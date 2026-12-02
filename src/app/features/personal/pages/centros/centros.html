@@ -1,0 +1,707 @@
+<div class="min-h-screen bg-[var(--color-app-bg)] text-[var(--color-app-text)] p-4 sm:p-6 lg:p-8">
+
+  <div class="max-w-7xl mx-auto space-y-6">
+
+    <!-- ENCABEZADO DE PÁGINA -->
+    <div class="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
+      <div>
+        <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[var(--color-brand-secondary)] mb-1">
+          <span>Fundación Palliri</span>
+          <span>•</span>
+          <span>Infraestructura y Cobertura Territorial</span>
+        </div>
+        <h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-[var(--color-app-text)]">
+          Centros y Sedes de Atención
+        </h1>
+        <p class="text-sm text-[var(--color-app-text-muted)] mt-1">
+          Administración de centros institucionales, direcciones, áreas operativas, personal asignado, estudiantes atendidos y marcaciones del día.
+        </p>
+      </div>
+
+      <!-- ACCIONES PRINCIPALES -->
+      <div class="flex flex-wrap items-center gap-3">
+        <a href="#asignar-centro-personal"
+           class="inline-flex items-center gap-2 px-4 py-2.5 text-sm font-semibold rounded-xl bg-[var(--color-brand-secondary)] text-white hover:opacity-95 shadow-sm transition-colors">
+          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z" />
+          </svg>
+          <span>Asignar personal y áreas</span>
+        </a>
+
+        <a href="#crear-centro"
+           class="inline-flex items-center gap-2 px-4 py-2.5 text-sm font-semibold rounded-xl bg-[var(--color-brand-primary)] hover:bg-[var(--color-brand-primary-hover)] text-white shadow-sm transition-colors">
+          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4" />
+          </svg>
+          <span>Crear nuevo centro</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- TARJETAS DE INDICADORES (KPIs) -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+      <div class="p-5 rounded-2xl bg-[var(--color-app-surface)] border border-[var(--color-app-border)]">
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-bold uppercase tracking-wider text-[var(--color-app-text-muted)]">
+            Centros Activos
+          </span>
+          <span class="w-3 h-3 rounded-full bg-[var(--color-brand-secondary)]"></span>
+        </div>
+        <p class="text-3xl font-bold mt-2 text-[var(--color-app-text)]">4 Sedes</p>
+        <p class="text-xs text-[var(--color-brand-secondary)] font-medium mt-1">
+          3 operativos • 1 en apertura / acondicionamiento
+        </p>
+      </div>
+
+      <div class="p-5 rounded-2xl bg-[var(--color-app-surface)] border border-[var(--color-app-border)]">
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-bold uppercase tracking-wider text-[var(--color-app-text-muted)]">
+            Marcaciones Hoy
+          </span>
+          <span class="w-3 h-3 rounded-full bg-[var(--color-brand-accent)]"></span>
+        </div>
+        <p class="text-3xl font-bold mt-2 text-[var(--color-brand-accent)]">21 / 24</p>
+        <p class="text-xs text-[var(--color-app-text-muted)] mt-1">
+          Colaboradores presentes registrados hoy en sede
+        </p>
+      </div>
+
+      <div class="p-5 rounded-2xl bg-[var(--color-app-surface)] border border-[var(--color-app-border)]">
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-bold uppercase tracking-wider text-[var(--color-app-text-muted)]">
+            Estudiantes en Centros
+          </span>
+          <span class="w-3 h-3 rounded-full bg-[var(--color-brand-primary)]"></span>
+        </div>
+        <p class="text-3xl font-bold mt-2 text-[var(--color-app-text)]">186</p>
+        <p class="text-xs text-[var(--color-app-text-muted)] mt-1">
+          Capacidad instalada total: 240 cupos
+        </p>
+      </div>
+
+      <div class="p-5 rounded-2xl bg-[var(--color-app-surface)] border border-[var(--color-app-border)]">
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-bold uppercase tracking-wider text-[var(--color-app-text-muted)]">
+            Áreas Habilitadas
+          </span>
+          <svg class="w-4 h-4 text-[var(--color-brand-secondary)]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5m0 0h4m-4 0V11m0 0h4m-4 0H9" />
+          </svg>
+        </div>
+        <p class="text-3xl font-bold mt-2 text-[var(--color-app-text)]">6 Áreas</p>
+        <p class="text-xs text-[var(--color-brand-secondary)] font-medium mt-1">
+          Psico, Salud, Educación, Social, Talleres, Mant.
+        </p>
+      </div>
+    </div>
+
+    <!-- BARRA DE FILTROS Y BÚSQUEDA -->
+    <div class="p-4 rounded-2xl bg-[var(--color-app-surface)] border border-[var(--color-app-border)]">
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+
+        <div class="flex flex-wrap items-center gap-1.5 bg-[var(--color-app-bg)] p-1.5 rounded-xl border border-[var(--color-app-border)]">
+          <button type="button"
+                  class="px-3.5 py-1.5 text-xs font-semibold rounded-lg bg-[var(--color-brand-secondary)] text-white">
+            Todos los centros (4)
+          </button>
+          <button type="button"
+                  class="px-3.5 py-1.5 text-xs font-medium rounded-lg text-[var(--color-app-text-muted)] hover:text-[var(--color-app-text)]">
+            Operativos (3)
+          </button>
+          <button type="button"
+                  class="px-3.5 py-1.5 text-xs font-medium rounded-lg text-[var(--color-app-text-muted)] hover:text-[var(--color-app-text)]">
+            En implementación (1)
+          </button>
+        </div>
+
+        <div class="flex flex-col sm:flex-row gap-3">
+          <select class="px-3.5 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)] focus:outline-none focus:border-[var(--color-brand-primary)]">
+            <option>Filtrar por área de atención...</option>
+            <option>Psicología</option>
+            <option>Salud y Vacunas</option>
+            <option>Apoyo Pedagógico</option>
+            <option>Trabajo Social</option>
+            <option>Talleres Técnicos</option>
+          </select>
+
+          <div class="relative min-w-[250px]">
+            <input type="text"
+                   placeholder="Buscar centro, distrito, dirección o responsable..."
+                   class="w-full pl-9 pr-3 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)] placeholder-[var(--color-app-text-muted)] focus:outline-none focus:border-[var(--color-brand-primary)]" />
+            <svg class="w-4 h-4 text-[var(--color-app-text-muted)] absolute left-3 top-2.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+            </svg>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- TABLA DE CENTROS DE FUNDACIÓN PALLIRI -->
+    <div class="rounded-2xl bg-[var(--color-app-surface)] border border-[var(--color-app-border)] overflow-hidden">
+      <div class="px-6 py-4 border-b border-[var(--color-app-border)] flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+        <div>
+          <h2 class="text-base font-bold text-[var(--color-app-text)]">Directorio de Centros y Sedes Palliri</h2>
+          <p class="text-xs text-[var(--color-app-text-muted)]">Vista general de infraestructura, vocación del centro, dotación de personal, estudiantes y asistencia del día.</p>
+        </div>
+        <span class="text-xs font-semibold text-[var(--color-brand-secondary)]">
+          El Alto • Departamento de La Paz
+        </span>
+      </div>
+
+      <div class="overflow-x-auto">
+        <table class="w-full text-left border-collapse">
+          <thead>
+          <tr class="border-b border-[var(--color-app-border)] bg-[var(--color-app-bg)]/80 text-[11px] font-bold uppercase tracking-wider text-[var(--color-app-text-muted)]">
+            <th class="py-3.5 px-5">Centro y Fotografía</th>
+            <th class="py-3.5 px-4">Dirección y Contacto</th>
+            <th class="py-3.5 px-4">Áreas y Vocación del Lugar</th>
+            <th class="py-3.5 px-4">Personal y Estudiantes</th>
+            <th class="py-3.5 px-4">Marcaciones Hoy</th>
+            <th class="py-3.5 px-5 text-right">Opciones</th>
+          </tr>
+          </thead>
+
+          <tbody class="divide-y divide-[var(--color-app-border)] text-sm">
+
+          <!-- CENTRO 1: SEDE CENTRAL EL ALTO -->
+          <tr class="hover:bg-[var(--color-app-bg)]/60 transition-colors">
+            <td class="py-4 px-5">
+              <div class="flex items-center gap-3.5">
+                <div class="w-20 h-14 rounded-xl overflow-hidden border border-[var(--color-app-border)] bg-[var(--color-brand-secondary)]/10 shrink-0 relative">
+                  <img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=300&q=80"
+                       alt="Centro El Alto Sede Central"
+                       class="w-full h-full object-cover" />
+                </div>
+                <div>
+                  <div class="flex items-center gap-2">
+                    <span class="font-bold text-[var(--color-app-text)]">Centro El Alto (Sede Central)</span>
+                  </div>
+                  <div class="text-xs text-[var(--color-app-text-muted)] mt-0.5">
+                    Cód: <span class="font-mono font-semibold text-[var(--color-brand-secondary)]">CEN-PAL-01</span>
+                    • Coord. Lic. Ana Martínez
+                  </div>
+                  <span class="inline-flex items-center gap-1 mt-1 px-2 py-0.5 rounded-full text-[10px] font-semibold bg-[var(--color-brand-accent)]/15 text-[var(--color-brand-accent)]">
+                      <span class="w-1.5 h-1.5 rounded-full bg-[var(--color-brand-accent)]"></span>
+                      Operativo • Lunes a Sábado
+                    </span>
+                </div>
+              </div>
+            </td>
+
+            <td class="py-4 px-4">
+              <div class="text-xs font-semibold text-[var(--color-app-text)]">Av. 6 de Marzo y Calle 4, Zona Villa Bolívar "A"</div>
+              <div class="text-[11px] text-[var(--color-app-text-muted)] mt-0.5">Distrito 1 • El Alto</div>
+              <div class="text-[11px] font-mono text-[var(--color-brand-secondary)] mt-0.5">Tel: 2-2824510 • Horario: 07:30 - 18:30</div>
+            </td>
+
+            <td class="py-4 px-4">
+              <p class="text-xs text-[var(--color-app-text)] font-medium mb-1.5">
+                Atención integral, refuerzo escolar, consultorio psicológico y enfermería.
+              </p>
+              <div class="flex flex-wrap gap-1">
+                <span class="px-2 py-0.5 rounded text-[10px] font-semibold bg-[var(--color-brand-secondary)]/10 text-[var(--color-brand-secondary)]">Psicología</span>
+                <span class="px-2 py-0.5 rounded text-[10px] font-semibold bg-[var(--color-brand-accent)]/15 text-[var(--color-brand-accent)]">Salud/Vacunas</span>
+                <span class="px-2 py-0.5 rounded text-[10px] font-semibold bg-[var(--color-brand-primary)]/15 text-[var(--color-brand-primary)]">Pedagógico</span>
+                <span class="px-2 py-0.5 rounded text-[10px] font-medium bg-[var(--color-app-bg)] border border-[var(--color-app-border)]">Trabajo Social</span>
+              </div>
+            </td>
+
+            <td class="py-4 px-4">
+              <div class="text-xs font-bold text-[var(--color-app-text)]">12 personas trabajan aquí</div>
+              <div class="text-[11px] text-[var(--color-app-text-muted)]">8 empleados • 2 pasantes • 2 salud/mant.</div>
+              <div class="text-xs font-semibold text-[var(--color-brand-secondary)] mt-1">112 / 120 estudiantes</div>
+            </td>
+
+            <td class="py-4 px-4">
+              <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-bold bg-[var(--color-brand-accent)]/15 text-[var(--color-brand-accent)]">
+                11 / 12 marcaron
+              </div>
+              <div class="text-[11px] text-[var(--color-app-text-muted)] mt-1">1 en salida de campo</div>
+            </td>
+
+            <td class="py-4 px-5 text-right">
+              <div class="inline-flex flex-col sm:flex-row items-end sm:items-center justify-end gap-1.5">
+                <a href="#asignar-centro-personal"
+                   class="px-2.5 py-1.5 text-xs font-semibold rounded-lg bg-[var(--color-brand-secondary)]/10 text-[var(--color-brand-secondary)] hover:bg-[var(--color-brand-secondary)] hover:text-white transition-colors">
+                  Personal / Áreas
+                </a>
+                <button type="button"
+                        class="px-2.5 py-1.5 text-xs font-medium rounded-lg border border-[var(--color-app-border)] text-[var(--color-app-text)] hover:border-[var(--color-brand-primary)] hover:text-[var(--color-brand-primary)] transition-colors">
+                  Editar
+                </button>
+              </div>
+            </td>
+          </tr>
+
+          <!-- CENTRO 2: CENTRO DISTRITAL RÍO SECO -->
+          <tr class="hover:bg-[var(--color-app-bg)]/60 transition-colors">
+            <td class="py-4 px-5">
+              <div class="flex items-center gap-3.5">
+                <div class="w-20 h-14 rounded-xl overflow-hidden border border-[var(--color-app-border)] bg-[var(--color-brand-secondary)]/10 shrink-0">
+                  <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=300&q=80"
+                       alt="Centro Distrital Río Seco"
+                       class="w-full h-full object-cover" />
+                </div>
+                <div>
+                  <div class="font-bold text-[var(--color-app-text)]">Centro Distrital Río Seco</div>
+                  <div class="text-xs text-[var(--color-app-text-muted)] mt-0.5">
+                    Cód: <span class="font-mono font-semibold text-[var(--color-brand-secondary)]">CEN-PAL-02</span>
+                    • Coord. Lic. Marco Quispe
+                  </div>
+                  <span class="inline-flex items-center gap-1 mt-1 px-2 py-0.5 rounded-full text-[10px] font-semibold bg-[var(--color-brand-accent)]/15 text-[var(--color-brand-accent)]">
+                      <span class="w-1.5 h-1.5 rounded-full bg-[var(--color-brand-accent)]"></span>
+                      Operativo • Lunes a Viernes
+                    </span>
+                </div>
+              </div>
+            </td>
+
+            <td class="py-4 px-4">
+              <div class="text-xs font-semibold text-[var(--color-app-text)]">Av. Juan Pablo II, Parada 4, Zona Río Seco</div>
+              <div class="text-[11px] text-[var(--color-app-text-muted)] mt-0.5">Distrito 4 • El Alto</div>
+              <div class="text-[11px] font-mono text-[var(--color-brand-secondary)] mt-0.5">Tel: 2-2861904 • Horario: 08:00 - 17:30</div>
+            </td>
+
+            <td class="py-4 px-4">
+              <p class="text-xs text-[var(--color-app-text)] font-medium mb-1.5">
+                Nivelación escolar primaria/secundaria, biblioteca y acompañamiento juvenil.
+              </p>
+              <div class="flex flex-wrap gap-1">
+                <span class="px-2 py-0.5 rounded text-[10px] font-semibold bg-[var(--color-brand-primary)]/15 text-[var(--color-brand-primary)]">Pedagógico</span>
+                <span class="px-2 py-0.5 rounded text-[10px] font-semibold bg-[var(--color-brand-secondary)]/10 text-[var(--color-brand-secondary)]">Psicología</span>
+                <span class="px-2 py-0.5 rounded text-[10px] font-medium bg-[var(--color-app-bg)] border border-[var(--color-app-border)]">Trabajo Social</span>
+              </div>
+            </td>
+
+            <td class="py-4 px-4">
+              <div class="text-xs font-bold text-[var(--color-app-text)]">7 personas trabajan aquí</div>
+              <div class="text-[11px] text-[var(--color-app-text-muted)]">4 empleados • 2 pasantes • 1 mant.</div>
+              <div class="text-xs font-semibold text-[var(--color-brand-secondary)] mt-1">46 / 60 estudiantes</div>
+            </td>
+
+            <td class="py-4 px-4">
+              <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-bold bg-[var(--color-brand-accent)]/15 text-[var(--color-brand-accent)]">
+                6 / 7 marcaron
+              </div>
+              <div class="text-[11px] text-[var(--color-app-text-muted)] mt-1">1 pasante con permiso</div>
+            </td>
+
+            <td class="py-4 px-5 text-right">
+              <div class="inline-flex flex-col sm:flex-row items-end sm:items-center justify-end gap-1.5">
+                <a href="#asignar-centro-personal"
+                   class="px-2.5 py-1.5 text-xs font-semibold rounded-lg bg-[var(--color-brand-secondary)]/10 text-[var(--color-brand-secondary)] hover:bg-[var(--color-brand-secondary)] hover:text-white transition-colors">
+                  Personal / Áreas
+                </a>
+                <button type="button"
+                        class="px-2.5 py-1.5 text-xs font-medium rounded-lg border border-[var(--color-app-border)] text-[var(--color-app-text)] hover:border-[var(--color-brand-primary)] hover:text-[var(--color-brand-primary)] transition-colors">
+                  Editar
+                </button>
+              </div>
+            </td>
+          </tr>
+
+          <!-- CENTRO 3: CENTRO COMUNITARIO SENKATA -->
+          <tr class="hover:bg-[var(--color-app-bg)]/60 transition-colors">
+            <td class="py-4 px-5">
+              <div class="flex items-center gap-3.5">
+                <div class="w-20 h-14 rounded-xl overflow-hidden border border-[var(--color-app-border)] bg-[var(--color-brand-secondary)]/10 shrink-0">
+                  <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=300&q=80"
+                       alt="Centro Comunitario Senkata"
+                       class="w-full h-full object-cover" />
+                </div>
+                <div>
+                  <div class="font-bold text-[var(--color-app-text)]">Centro Comunitario Senkata</div>
+                  <div class="text-xs text-[var(--color-app-text-muted)] mt-0.5">
+                    Cód: <span class="font-mono font-semibold text-[var(--color-brand-secondary)]">CEN-PAL-03</span>
+                    • Coord. Lic. Carla Flores
+                  </div>
+                  <span class="inline-flex items-center gap-1 mt-1 px-2 py-0.5 rounded-full text-[10px] font-semibold bg-[var(--color-brand-accent)]/15 text-[var(--color-brand-accent)]">
+                      <span class="w-1.5 h-1.5 rounded-full bg-[var(--color-brand-accent)]"></span>
+                      Operativo • Lunes a Sábado
+                    </span>
+                </div>
+              </div>
+            </td>
+
+            <td class="py-4 px-4">
+              <div class="text-xs font-semibold text-[var(--color-app-text)]">Carretera a Oruro Km 10, Zona Senkata 79</div>
+              <div class="text-[11px] text-[var(--color-app-text-muted)] mt-0.5">Distrito 8 • El Alto</div>
+              <div class="text-[11px] font-mono text-[var(--color-brand-secondary)] mt-0.5">Tel: 2-2857721 • Horario: 08:00 - 17:00</div>
+            </td>
+
+            <td class="py-4 px-4">
+              <p class="text-xs text-[var(--color-app-text)] font-medium mb-1.5">
+                Escuela de familias, campañas de vacunación, nutrición y talleres comunitarios.
+              </p>
+              <div class="flex flex-wrap gap-1">
+                <span class="px-2 py-0.5 rounded text-[10px] font-medium bg-[var(--color-app-bg)] border border-[var(--color-app-border)]">Trabajo Social</span>
+                <span class="px-2 py-0.5 rounded text-[10px] font-semibold bg-[var(--color-brand-accent)]/15 text-[var(--color-brand-accent)]">Salud/Vacunas</span>
+                <span class="px-2 py-0.5 rounded text-[10px] font-medium bg-[var(--color-app-bg)] border border-[var(--color-app-border)]">Mantenimiento</span>
+              </div>
+            </td>
+
+            <td class="py-4 px-4">
+              <div class="text-xs font-bold text-[var(--color-app-text)]">5 personas trabajan aquí</div>
+              <div class="text-[11px] text-[var(--color-app-text-muted)]">2 empleados • 2 salud/social • 1 mant.</div>
+              <div class="text-xs font-semibold text-[var(--color-brand-secondary)] mt-1">28 / 40 estudiantes</div>
+            </td>
+
+            <td class="py-4 px-4">
+              <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-bold bg-[var(--color-brand-accent)]/15 text-[var(--color-brand-accent)]">
+                4 / 5 marcaron
+              </div>
+              <div class="text-[11px] text-[var(--color-app-text-muted)] mt-1">1 en visita domiciliaria</div>
+            </td>
+
+            <td class="py-4 px-5 text-right">
+              <div class="inline-flex flex-col sm:flex-row items-end sm:items-center justify-end gap-1.5">
+                <a href="#asignar-centro-personal"
+                   class="px-2.5 py-1.5 text-xs font-semibold rounded-lg bg-[var(--color-brand-secondary)]/10 text-[var(--color-brand-secondary)] hover:bg-[var(--color-brand-secondary)] hover:text-white transition-colors">
+                  Personal / Áreas
+                </a>
+                <button type="button"
+                        class="px-2.5 py-1.5 text-xs font-medium rounded-lg border border-[var(--color-app-border)] text-[var(--color-app-text)] hover:border-[var(--color-brand-primary)] hover:text-[var(--color-brand-primary)] transition-colors">
+                  Editar
+                </button>
+              </div>
+            </td>
+          </tr>
+
+          <!-- CENTRO 4: NUEVO CENTRO EN IMPLEMENTACIÓN -->
+          <tr class="bg-[var(--color-app-bg)]/30 hover:bg-[var(--color-app-bg)]/60 transition-colors">
+            <td class="py-4 px-5">
+              <div class="flex items-center gap-3.5">
+                <div class="w-20 h-14 rounded-xl overflow-hidden border border-[var(--color-app-border)] bg-[var(--color-brand-primary)]/10 shrink-0">
+                  <img src="https://images.unsplash.com/photo-1519452635265-7b1fbfd1e4e0?auto=format&fit=crop&w=300&q=80"
+                       alt="Centro Taller Juvenil Villa Adela"
+                       class="w-full h-full object-cover" />
+                </div>
+                <div>
+                  <div class="font-bold text-[var(--color-app-text)]">Centro Taller Juvenil Villa Adela</div>
+                  <div class="text-xs text-[var(--color-app-text-muted)] mt-0.5">
+                    Cód: <span class="font-mono font-semibold text-[var(--color-brand-primary)]">CEN-PAL-04</span>
+                    • Apertura Gestión 2027
+                  </div>
+                  <span class="inline-flex items-center gap-1 mt-1 px-2 py-0.5 rounded-full text-[10px] font-semibold bg-[var(--color-brand-primary)]/15 text-[var(--color-brand-primary)]">
+                      En implementación
+                    </span>
+                </div>
+              </div>
+            </td>
+
+            <td class="py-4 px-4">
+              <div class="text-xs font-semibold text-[var(--color-app-text)]">Av. Bolivia, Plaza Principal Villa Adela</div>
+              <div class="text-[11px] text-[var(--color-app-text-muted)] mt-0.5">Distrito 3 • El Alto</div>
+              <div class="text-[11px] text-[var(--color-app-text-muted)] mt-0.5">Acondicionamiento de aulas</div>
+            </td>
+
+            <td class="py-4 px-4">
+              <p class="text-xs text-[var(--color-app-text)] font-medium mb-1.5">
+                Formación técnica juvenil, computación, robótica y orientación vocacional.
+              </p>
+              <div class="flex flex-wrap gap-1">
+                <span class="px-2 py-0.5 rounded text-[10px] font-semibold bg-[var(--color-brand-primary)]/15 text-[var(--color-brand-primary)]">Talleres Técnicos</span>
+                <span class="px-2 py-0.5 rounded text-[10px] font-semibold bg-[var(--color-brand-secondary)]/10 text-[var(--color-brand-secondary)]">Psicología</span>
+              </div>
+            </td>
+
+            <td class="py-4 px-4">
+              <div class="text-xs font-bold text-[var(--color-app-text)]">0 asignados aún</div>
+              <div class="text-[11px] text-[var(--color-app-text-muted)]">Capacidad proyectada: 60 alumnos</div>
+            </td>
+
+            <td class="py-4 px-4">
+              <span class="text-xs text-[var(--color-app-text-muted)]">Sin marcación activa</span>
+            </td>
+
+            <td class="py-4 px-5 text-right">
+              <a href="#asignar-centro-personal"
+                 class="px-3 py-1.5 text-xs font-semibold rounded-lg bg-[var(--color-brand-primary)] text-white hover:bg-[var(--color-brand-primary-hover)] transition-colors">
+                Asignar equipo
+              </a>
+            </td>
+          </tr>
+
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- PANELES OPERATIVOS: CREAR NUEVO CENTRO + ASIGNAR PERSONAL Y ÁREAS AL CENTRO -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 pt-2">
+
+      <!-- COLUMNA IZQUIERDA (7 COLS): CREAR NUEVO CENTRO -->
+      <div id="crear-centro" class="lg:col-span-7 rounded-2xl bg-[var(--color-app-surface)] border border-[var(--color-app-border)] p-6">
+        <div class="flex items-center justify-between pb-4 mb-5 border-b border-[var(--color-app-border)]">
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-[var(--color-brand-primary)]">
+              Expansión Institucional
+            </span>
+            <h2 class="text-lg font-bold text-[var(--color-app-text)]">
+              Crear Nuevo Centro / Sede
+            </h2>
+            <p class="text-xs text-[var(--color-app-text-muted)]">
+              Registra una nueva sede con su foto representativa, ubicación, vocación y áreas que funcionarán en el lugar.
+            </p>
+          </div>
+          <span class="px-2.5 py-1 text-xs font-mono font-semibold rounded-lg bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-brand-secondary)]">
+            CEN-PAL-05
+          </span>
+        </div>
+
+        <form class="space-y-4">
+          <!-- Subir fotografía representativa del centro -->
+          <div class="p-3.5 rounded-xl bg-[var(--color-app-bg)] border border-dashed border-[var(--color-app-border)] flex flex-col sm:flex-row sm:items-center gap-4">
+            <div class="w-20 h-14 rounded-xl bg-[var(--color-brand-secondary)]/10 text-[var(--color-brand-secondary)] flex items-center justify-center shrink-0">
+              <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+              </svg>
+            </div>
+            <div class="flex-1">
+              <p class="text-xs font-bold text-[var(--color-app-text)]">Fotografía Representativa del Centro</p>
+              <p class="text-[11px] text-[var(--color-app-text-muted)]">Fachada, aulas o espacio comunitario (JPG/PNG/WEBP).</p>
+            </div>
+            <button type="button"
+                    class="px-3 py-1.5 text-xs font-semibold rounded-lg bg-[var(--color-brand-secondary)]/10 text-[var(--color-brand-secondary)] hover:bg-[var(--color-brand-secondary)] hover:text-white shrink-0">
+              Subir foto
+            </button>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5">
+            <div class="sm:col-span-2">
+              <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">Nombre del Centro</label>
+              <input type="text"
+                     placeholder="Ej. Centro Comunitario Alto Lima"
+                     class="w-full px-3.5 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]" />
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">Estado del Centro</label>
+              <select class="w-full px-3.5 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]">
+                <option>Operativo</option>
+                <option>En implementación</option>
+                <option>Temporal / Convenio</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5">
+            <div class="sm:col-span-2">
+              <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">Dirección Exacta y Zona</label>
+              <input type="text"
+                     placeholder="Ej. Av. Alfonso Ugarte N° 420, Zona Alto Lima 1ra Sección"
+                     class="w-full px-3.5 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]" />
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">Capacidad Estudiantes</label>
+              <input type="number"
+                     value="50"
+                     class="w-full px-3.5 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]" />
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+            <div>
+              <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">Teléfono / Horario de Atención</label>
+              <input type="text"
+                     placeholder="Ej. 2-2841122 • Lunes a Viernes 08:00 - 17:30"
+                     class="w-full px-3.5 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]" />
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">Responsable / Coordinador de Sede</label>
+              <select class="w-full px-3.5 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]">
+                <option>Seleccionar responsable...</option>
+                <option>Lic. Ana Martínez</option>
+                <option>Lic. Marco Quispe</option>
+                <option>Lic. Carla Flores</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">
+              ¿A qué se dedica este centro? (Vocación y Servicios del Lugar)
+            </label>
+            <textarea rows="2"
+                      placeholder="Ej. Centro enfocado en nivelación escolar primaria, acompañamiento psicológico infantil y talleres para padres..."
+                      class="w-full px-3.5 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]"></textarea>
+          </div>
+
+          <!-- Selección de Áreas que tiene o va a tener el centro -->
+          <div class="p-3.5 rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)]">
+            <p class="text-xs font-bold text-[var(--color-app-text)] mb-2">
+              Áreas que tiene o va a tener este centro
+            </p>
+            <div class="grid grid-cols-2 sm:grid-cols-3 gap-2 text-xs text-[var(--color-app-text)]">
+              <label class="inline-flex items-center gap-2">
+                <input type="checkbox" checked class="accent-[var(--color-brand-primary)]" />
+                <span>Psicología</span>
+              </label>
+              <label class="inline-flex items-center gap-2">
+                <input type="checkbox" checked class="accent-[var(--color-brand-primary)]" />
+                <span>Apoyo Pedagógico</span>
+              </label>
+              <label class="inline-flex items-center gap-2">
+                <input type="checkbox" class="accent-[var(--color-brand-primary)]" />
+                <span>Salud y Vacunas</span>
+              </label>
+              <label class="inline-flex items-center gap-2">
+                <input type="checkbox" checked class="accent-[var(--color-brand-primary)]" />
+                <span>Trabajo Social</span>
+              </label>
+              <label class="inline-flex items-center gap-2">
+                <input type="checkbox" class="accent-[var(--color-brand-primary)]" />
+                <span>Talleres Técnicos</span>
+              </label>
+              <label class="inline-flex items-center gap-2">
+                <input type="checkbox" class="accent-[var(--color-brand-primary)]" />
+                <span>Mantenimiento</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-end gap-3 pt-2 border-t border-[var(--color-app-border)]">
+            <button type="button"
+                    class="px-4 py-2 text-xs font-medium rounded-xl border border-[var(--color-app-border)] text-[var(--color-app-text)] hover:bg-[var(--color-app-bg)]">
+              Limpiar
+            </button>
+            <button type="button"
+                    class="px-5 py-2 text-xs font-semibold rounded-xl bg-[var(--color-brand-primary)] hover:bg-[var(--color-brand-primary-hover)] text-white shadow-sm">
+              Guardar Nuevo Centro
+            </button>
+          </div>
+        </form>
+      </div>
+
+      <!-- COLUMNA DERECHA (5 COLS): ASIGNAR PERSONAS Y ÁREAS A UN CENTRO EXISTENTE -->
+      <div id="asignar-centro-personal" class="lg:col-span-5 rounded-2xl bg-[var(--color-app-surface)] border border-[var(--color-app-border)] p-6 flex flex-col justify-between">
+        <div>
+          <div class="pb-4 mb-5 border-b border-[var(--color-app-border)]">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-[var(--color-brand-secondary)]">
+              Dotación y Habilitación
+            </span>
+            <h2 class="text-lg font-bold text-[var(--color-app-text)]">
+              Asignar Personas y Áreas al Centro
+            </h2>
+            <p class="text-xs text-[var(--color-app-text-muted)]">
+              Vincula personal (empleados, pasantes, salud o mantenimiento) y habilita nuevas áreas en una sede.
+            </p>
+          </div>
+
+          <form class="space-y-4">
+            <div>
+              <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">Centro Destino</label>
+              <select class="w-full px-3.5 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]">
+                <option>CEN-PAL-04 • Centro Taller Juvenil Villa Adela</option>
+                <option>CEN-PAL-01 • Centro El Alto (Sede Central)</option>
+                <option>CEN-PAL-02 • Centro Distrital Río Seco</option>
+                <option>CEN-PAL-03 • Centro Comunitario Senkata</option>
+              </select>
+            </div>
+
+            <!-- Habilitar áreas del lugar -->
+            <div class="p-3.5 rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] space-y-2">
+              <span class="block text-xs font-bold text-[var(--color-app-text)]">
+                Áreas Habilitadas en este Lugar
+              </span>
+              <div class="flex flex-wrap gap-1.5 text-xs">
+                <label class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-[var(--color-app-surface)] border border-[var(--color-app-border)]">
+                  <input type="checkbox" checked class="accent-[var(--color-brand-primary)]" />
+                  <span>Talleres Técnicos</span>
+                </label>
+                <label class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-[var(--color-app-surface)] border border-[var(--color-app-border)]">
+                  <input type="checkbox" checked class="accent-[var(--color-brand-primary)]" />
+                  <span>Psicología</span>
+                </label>
+                <label class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-[var(--color-app-surface)] border border-[var(--color-app-border)]">
+                  <input type="checkbox" class="accent-[var(--color-brand-primary)]" />
+                  <span>Salud / Enfermería</span>
+                </label>
+                <label class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-[var(--color-app-surface)] border border-[var(--color-app-border)]">
+                  <input type="checkbox" class="accent-[var(--color-brand-primary)]" />
+                  <span>Mantenimiento</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Seleccionar personas a asignar -->
+            <div class="p-3.5 rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] space-y-2">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-bold text-[var(--color-app-text)]">Personal a Asignar a esta Sede</span>
+                <span class="text-[11px] font-semibold text-[var(--color-brand-secondary)]">2 seleccionados</span>
+              </div>
+
+              <div class="space-y-1.5 text-xs">
+                <label class="flex items-center justify-between p-2 rounded-lg bg-[var(--color-app-surface)] border border-[var(--color-app-border)]">
+                  <span class="inline-flex items-center gap-2 font-medium text-[var(--color-app-text)]">
+                    <input type="checkbox" checked class="accent-[var(--color-brand-primary)]" />
+                    <span>Lic. Rodrigo Ticona</span>
+                  </span>
+                  <span class="text-[10px] text-[var(--color-app-text-muted)]">Psicología</span>
+                </label>
+
+                <label class="flex items-center justify-between p-2 rounded-lg bg-[var(--color-app-surface)] border border-[var(--color-app-border)]">
+                  <span class="inline-flex items-center gap-2 font-medium text-[var(--color-app-text)]">
+                    <input type="checkbox" checked class="accent-[var(--color-brand-primary)]" />
+                    <span>Prof. Paola Apaza</span>
+                  </span>
+                  <span class="text-[10px] text-[var(--color-app-text-muted)]">Talleres / Educ.</span>
+                </label>
+
+                <label class="flex items-center justify-between p-2 rounded-lg bg-[var(--color-app-surface)] border border-[var(--color-app-border)]">
+                  <span class="inline-flex items-center gap-2 font-medium text-[var(--color-app-text)]">
+                    <input type="checkbox" class="accent-[var(--color-brand-primary)]" />
+                    <span>Roberto Quispe Callisaya</span>
+                  </span>
+                  <span class="text-[10px] text-[var(--color-app-text-muted)]">Mantenimiento</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-3">
+              <div>
+                <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">Días de Asistencia</label>
+                <select class="w-full px-3 py-2 text-xs rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]">
+                  <option>Lunes a Viernes</option>
+                  <option>Martes y Jueves (Rotativo)</option>
+                  <option>Sábados / Talleres</option>
+                </select>
+              </div>
+
+              <div>
+                <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">Control Marcación</label>
+                <select class="w-full px-3 py-2 text-xs rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]">
+                  <option>Habilitado en este centro</option>
+                  <option>Marcación itinerante</option>
+                </select>
+              </div>
+            </div>
+
+            <button type="button"
+                    class="w-full py-2.5 px-4 text-xs font-semibold rounded-xl bg-[var(--color-brand-secondary)] text-white hover:opacity-95 shadow-sm transition-colors">
+              Confirmar Asignación al Centro
+            </button>
+          </form>
+        </div>
+
+        <div class="mt-5 p-3.5 rounded-xl bg-[var(--color-brand-accent)]/10 border border-[var(--color-brand-accent)]/25">
+          <p class="text-xs font-semibold text-[var(--color-brand-accent)]">
+            Control de Marcaciones por Sede
+          </p>
+          <p class="text-[11px] text-[var(--color-app-text-muted)] mt-1 leading-relaxed">
+            Al asignar personal a un centro, su marcación diaria queda vinculada automáticamente a esa sede para que Dirección vea quién está presente en cada punto de atención.
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</div>

@@ -22,9 +22,22 @@ export const routes: Routes = [
   {
     path: 'academica',
     loadComponent: () =>
-      import('./features/academica/academica-layout/academica-layout').then((m) => m.AcademicaLayout),
+      import('./features/academica/academica-layout/academica-layout').then(
+        (m) => m.AcademicaLayout,
+      ),
     loadChildren: () =>
-      import('./features/academica/academica-layout/academica.layout.routes').then((m) => m.academicaLayoutRoutes), // O el nombre que exportes en tu archivo de rutas
+      import('./features/academica/academica-layout/academica.layout.routes').then(
+        (m) => m.academicaLayoutRoutes,
+      ), // O el nombre que exportes en tu archivo de rutas
+  },
+  {
+    path: 'personal',
+    loadComponent: () =>
+      import('./features/personal/personal-layout/personal-layout').then((m) => m.PersonalLayout),
+    loadChildren: () =>
+      import('./features/personal/personal-layout/personal.layout.routes').then(
+        (m) => m.personalLayoutRoutes,
+      ), // O el nombre que exportes en tu archivo de rutas
   },
   {
     path: 'principal',

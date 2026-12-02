@@ -54,8 +54,10 @@ export class Login {
     }
   }
 
-  ingresarSistema() {
+  ingresarSistema(ruta: string): void {
     //this.router.navigate(['/admin']);
-    this.router.navigate(['/academica']);
+    //this.router.navigate(['/academica']);
+    //this.router.navigate(['/personal']);
+    this.router.navigate([ruta]);
   }
 }

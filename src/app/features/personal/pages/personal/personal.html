@@ -1,0 +1,713 @@
+<div class="min-h-screen bg-[var(--color-app-bg)] text-[var(--color-app-text)] p-4 sm:p-6 lg:p-8">
+
+  <div class="max-w-7xl mx-auto space-y-6">
+
+    <!-- ENCABEZADO DE PÁGINA -->
+    <div class="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
+      <div>
+        <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[var(--color-brand-secondary)] mb-1">
+          <span>Fundación Palliri</span>
+          <span>•</span>
+          <span>Gestión de Talento, Áreas y Presencia</span>
+        </div>
+        <h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-[var(--color-app-text)]">
+          Personal Institucional y Apoyo Integral
+        </h1>
+        <p class="text-sm text-[var(--color-app-text-muted)] mt-1">
+          Empleados, pasantes, mantenimiento y áreas integrales: cargos, estudiantes a cargo, seguimientos, actividades, marcaciones y permisos.
+        </p>
+      </div>
+
+      <!-- ACCIONES PRINCIPALES -->
+      <div class="flex flex-wrap items-center gap-3">
+        <a href="#asignacion-marcaciones-permisos"
+           class="inline-flex items-center gap-2 px-4 py-2.5 text-sm font-medium rounded-xl border border-[var(--color-app-border)] bg-[var(--color-app-surface)] text-[var(--color-app-text)] hover:bg-[var(--color-app-bg)] transition-colors">
+          <svg class="w-4 h-4 text-[var(--color-brand-secondary)]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+          <span>Marcaciones y Permisos</span>
+        </a>
+
+        <a href="#alta-personal"
+           class="inline-flex items-center gap-2 px-4 py-2.5 text-sm font-semibold rounded-xl bg-[var(--color-brand-primary)] hover:bg-[var(--color-brand-primary-hover)] text-white shadow-sm transition-colors">
+          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4" />
+          </svg>
+          <span>Dar de alta personal</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- TARJETAS DE INDICADORES (KPIs) -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+      <div class="p-5 rounded-2xl bg-[var(--color-app-surface)] border border-[var(--color-app-border)]">
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-bold uppercase tracking-wider text-[var(--color-app-text-muted)]">
+            Personal Registrado
+          </span>
+          <span class="w-3 h-3 rounded-full bg-[var(--color-brand-secondary)]"></span>
+        </div>
+        <p class="text-3xl font-bold mt-2 text-[var(--color-app-text)]">24</p>
+        <p class="text-xs text-[var(--color-brand-secondary)] font-medium mt-1">
+          14 Empleados • 4 Pasantes • 6 Integral/Mant.
+        </p>
+      </div>
+
+      <div class="p-5 rounded-2xl bg-[var(--color-app-surface)] border border-[var(--color-app-border)]">
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-bold uppercase tracking-wider text-[var(--color-app-text-muted)]">
+            Estudiantes a Cargo
+          </span>
+          <span class="w-3 h-3 rounded-full bg-[var(--color-brand-accent)]"></span>
+        </div>
+        <p class="text-3xl font-bold mt-2 text-[var(--color-app-text)]">186</p>
+        <p class="text-xs text-[var(--color-brand-accent)] font-medium mt-1">
+          Cubiertos por equipos y áreas asignadas
+        </p>
+      </div>
+
+      <div class="p-5 rounded-2xl bg-[var(--color-app-surface)] border border-[var(--color-app-border)]">
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-bold uppercase tracking-wider text-[var(--color-app-text-muted)]">
+            Marcación de Hoy
+          </span>
+          <span class="w-3 h-3 rounded-full bg-[var(--color-brand-accent)]"></span>
+        </div>
+        <p class="text-3xl font-bold mt-2 text-[var(--color-brand-accent)]">21 / 24</p>
+        <p class="text-xs text-[var(--color-app-text-muted)] mt-1">
+          2 en actividad de campo • 1 con permiso
+        </p>
+      </div>
+
+      <div class="p-5 rounded-2xl bg-[var(--color-app-surface)] border border-[var(--color-brand-primary)]/50">
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-bold uppercase tracking-wider text-[var(--color-app-text-muted)]">
+            Solicitudes de Permiso
+          </span>
+          <span class="w-3 h-3 rounded-full bg-[var(--color-brand-primary)]"></span>
+        </div>
+        <p class="text-3xl font-bold mt-2 text-[var(--color-brand-primary)]">3</p>
+        <p class="text-xs text-[var(--color-brand-primary)] font-medium mt-1">
+          Pendientes de revisión o aprobación
+        </p>
+      </div>
+    </div>
+
+    <!-- BARRA DE FILTROS Y BÚSQUEDA -->
+    <div class="p-4 rounded-2xl bg-[var(--color-app-surface)] border border-[var(--color-app-border)]">
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+
+        <!-- Filtros por categoría de personal -->
+        <div class="flex flex-wrap items-center gap-1.5 bg-[var(--color-app-bg)] p-1.5 rounded-xl border border-[var(--color-app-border)]">
+          <button type="button"
+                  class="px-3 py-1.5 text-xs font-semibold rounded-lg bg-[var(--color-brand-secondary)] text-white">
+            Todo el personal (24)
+          </button>
+          <button type="button"
+                  class="px-3 py-1.5 text-xs font-medium rounded-lg text-[var(--color-app-text-muted)] hover:text-[var(--color-app-text)]">
+            Empleados (14)
+          </button>
+          <button type="button"
+                  class="px-3 py-1.5 text-xs font-medium rounded-lg text-[var(--color-app-text-muted)] hover:text-[var(--color-app-text)]">
+            Pasantes (4)
+          </button>
+          <button type="button"
+                  class="px-3 py-1.5 text-xs font-medium rounded-lg text-[var(--color-app-text-muted)] hover:text-[var(--color-app-text)]">
+            Salud / Integral (4)
+          </button>
+          <button type="button"
+                  class="px-3 py-1.5 text-xs font-medium rounded-lg text-[var(--color-app-text-muted)] hover:text-[var(--color-app-text)]">
+            Mantenimiento (2)
+          </button>
+        </div>
+
+        <!-- Filtro por Área y Buscador -->
+        <div class="flex flex-col sm:flex-row gap-3">
+          <select class="px-3.5 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)] focus:outline-none focus:border-[var(--color-brand-primary)]">
+            <option>Todas las áreas y centros</option>
+            <option>Área Psicología • Centro El Alto</option>
+            <option>Área Salud y Vacunas • Todos los centros</option>
+            <option>Apoyo Pedagógico • Centro Río Seco</option>
+            <option>Mantenimiento e Infraestructura • Centro Senkata</option>
+          </select>
+
+          <div class="relative min-w-[230px]">
+            <input type="text"
+                   placeholder="Buscar nombre, cargo o área..."
+                   class="w-full pl-9 pr-3 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)] placeholder-[var(--color-app-text-muted)] focus:outline-none focus:border-[var(--color-brand-primary)]" />
+            <svg class="w-4 h-4 text-[var(--color-app-text-muted)] absolute left-3 top-2.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+            </svg>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- LISTA / TARJETAS DE PERSONAL CON DETALLE INTEGRAL -->
+    <div class="space-y-4">
+
+      <!-- PERSONA 1: EMPLEADA / PSICÓLOGA SENIOR -->
+      <div class="rounded-2xl bg-[var(--color-app-surface)] border border-[var(--color-app-border)] p-5">
+        <div class="flex flex-col xl:flex-row xl:items-start xl:justify-between gap-5">
+
+          <!-- Perfil, Fotografía, Cargo, Área y Estudiantes a Cargo -->
+          <div class="xl:w-1/3 space-y-3.5">
+            <div class="flex items-center gap-3.5">
+              <img src="https://flowbite.com/docs/images/people/profile-picture-5.jpg"
+                   alt="Lic. Ana Martínez"
+                   class="w-14 h-14 rounded-2xl object-cover border-2 border-[var(--color-brand-primary)] shrink-0" />
+              <div>
+                <div class="flex flex-wrap items-center gap-1.5">
+                  <span class="px-2 py-0.5 text-[10px] font-bold rounded bg-[var(--color-brand-secondary)]/15 text-[var(--color-brand-secondary)]">
+                    Empleado
+                  </span>
+                  <span class="px-2 py-0.5 text-[10px] font-semibold rounded bg-[var(--color-brand-accent)]/15 text-[var(--color-brand-accent)]">
+                    Presente hoy
+                  </span>
+                </div>
+                <h3 class="text-base font-bold text-[var(--color-app-text)] mt-0.5">Lic. Ana Martínez</h3>
+                <p class="text-xs font-medium text-[var(--color-brand-primary)]">Psicóloga Senior • Jefa de Área</p>
+                <p class="text-[11px] text-[var(--color-app-text-muted)]">Área Psicología • Centro El Alto</p>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-2.5 text-xs">
+              <div class="p-2.5 rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)]">
+                <span class="block text-[10px] uppercase tracking-wider text-[var(--color-app-text-muted)]">Estudiantes a cargo</span>
+                <span class="text-base font-bold text-[var(--color-app-text)]">28 chicos</span>
+              </div>
+              <div class="p-2.5 rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)]">
+                <span class="block text-[10px] uppercase tracking-wider text-[var(--color-app-text-muted)]">Seguimientos</span>
+                <span class="text-base font-bold text-[var(--color-brand-accent)]">28 / 28 al día</span>
+              </div>
+            </div>
+
+            <!-- Últimas marcaciones y permiso -->
+            <div class="p-3 rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] space-y-1.5 text-xs">
+              <div class="flex items-center justify-between">
+                <span class="text-[var(--color-app-text-muted)] font-semibold">Última marcación:</span>
+                <span class="font-mono font-bold text-[var(--color-brand-accent)]">02/12/2026 • 07:54 hrs (Ingreso)</span>
+              </div>
+              <div class="flex items-center justify-between">
+                <span class="text-[var(--color-app-text-muted)]">Marcación anterior:</span>
+                <span class="font-mono text-[var(--color-app-text-muted)]">01/12/2026 • 16:32 hrs (Salida)</span>
+              </div>
+              <div class="flex items-center justify-between pt-1 border-t border-[var(--color-app-border)]">
+                <span class="text-[var(--color-app-text-muted)]">Permisos:</span>
+                <span class="font-medium text-[var(--color-app-text)]">Sin solicitudes pendientes</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Seguimientos, Último Seguimiento y Actividades (Pasadas y Planeadas) -->
+          <div class="xl:w-2/3 space-y-3">
+            <!-- Resumen y Último Seguimiento -->
+            <div class="p-3.5 rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)]">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+                <span class="text-xs font-bold text-[var(--color-app-text)]">
+                  Resumen de Seguimientos • Último: 01/12/2026
+                </span>
+                <span class="text-[11px] font-semibold text-[var(--color-brand-secondary)]">
+                  Informe SEG-2026-084
+                </span>
+              </div>
+              <p class="text-xs text-[var(--color-app-text-muted)] leading-relaxed">
+                Resumen: 84 sesiones individuales y grupales en el trimestre, 100% de fichas de seguimiento cargadas y coordinación activa con tutores. <strong class="text-[var(--color-app-text)]">Último seguimiento:</strong> Evaluación de avance emocional y concentración de Camila Mamani (EST-1042) en el plan PE-PAL-2026-01.
+              </p>
+            </div>
+
+            <!-- Actividades en las que participó vs Actividades que planea pasar -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+              <div class="p-3.5 rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)]">
+                <span class="block text-[10px] font-bold uppercase tracking-wider text-[var(--color-brand-accent)] mb-1.5">
+                  Actividades en las que Participó
+                </span>
+                <ul class="space-y-1 text-xs text-[var(--color-app-text)]">
+                  <li>• Jornada Comunitaria en Calle — Ceja (24/11/2026)</li>
+                  <li>• Taller de Convivencia y Juego — Río Seco (07/11/2026)</li>
+                </ul>
+              </div>
+
+              <div class="p-3.5 rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-brand-secondary)]/30">
+                <span class="block text-[10px] font-bold uppercase tracking-wider text-[var(--color-brand-secondary)] mb-1.5">
+                  Actividades que Planea Pasar (Viajes / Recreación)
+                </span>
+                <ul class="space-y-1 text-xs text-[var(--color-app-text)]">
+                  <li>• <strong>Campamento Lago Titicaca</strong> (12/12/2026 — Acompañante)</li>
+                  <li>• <strong>Caminata Recreativa Achocalla</strong> (19/12/2026 — Apoyo grupo)</li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Acciones rápidas de la persona -->
+            <div class="flex flex-wrap items-center justify-end gap-2 pt-1">
+              <a href="#asignacion-marcaciones-permisos"
+                 class="px-3 py-1.5 text-xs font-medium rounded-lg border border-[var(--color-app-border)] text-[var(--color-app-text)] hover:border-[var(--color-brand-secondary)] hover:text-[var(--color-brand-secondary)]">
+                Asignar área / ver marcaciones
+              </a>
+              <button type="button"
+                      class="px-3 py-1.5 text-xs font-semibold rounded-lg bg-[var(--color-brand-secondary)]/10 text-[var(--color-brand-secondary)] hover:bg-[var(--color-brand-secondary)] hover:text-white">
+                Ver todos sus seguimientos
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- PERSONA 2: PASANTE DE PSICOLOGÍA / APOYO INTEGRAL -->
+      <div class="rounded-2xl bg-[var(--color-app-surface)] border border-[var(--color-app-border)] p-5">
+        <div class="flex flex-col xl:flex-row xl:items-start xl:justify-between gap-5">
+
+          <div class="xl:w-1/3 space-y-3.5">
+            <div class="flex items-center gap-3.5">
+              <div class="w-14 h-14 rounded-2xl bg-[var(--color-brand-secondary)]/15 text-[var(--color-brand-secondary)] font-bold flex items-center justify-center text-base shrink-0 border border-[var(--color-brand-secondary)]/30">
+                DM
+              </div>
+              <div>
+                <div class="flex flex-wrap items-center gap-1.5">
+                  <span class="px-2 py-0.5 text-[10px] font-bold rounded bg-[var(--color-brand-primary)]/15 text-[var(--color-brand-primary)]">
+                    Pasante
+                  </span>
+                  <span class="px-2 py-0.5 text-[10px] font-semibold rounded bg-[var(--color-brand-primary)]/15 text-[var(--color-brand-primary)]">
+                    Permiso solicitado
+                  </span>
+                </div>
+                <h3 class="text-base font-bold text-[var(--color-app-text)] mt-0.5">Univ. Diego Mendoza Mamani</h3>
+                <p class="text-xs font-medium text-[var(--color-app-text-muted)]">Pasante de Psicología • Apoyo Integral</p>
+                <p class="text-[11px] text-[var(--color-app-text-muted)]">Área Psicología • Centro El Alto</p>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-2.5 text-xs">
+              <div class="p-2.5 rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)]">
+                <span class="block text-[10px] uppercase tracking-wider text-[var(--color-app-text-muted)]">Estudiantes a cargo</span>
+                <span class="text-base font-bold text-[var(--color-app-text)]">12 chicos</span>
+              </div>
+              <div class="p-2.5 rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)]">
+                <span class="block text-[10px] uppercase tracking-wider text-[var(--color-app-text-muted)]">Seguimientos</span>
+                <span class="text-base font-bold text-[var(--color-brand-primary)]">10 / 12 subidos</span>
+              </div>
+            </div>
+
+            <div class="p-3 rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] space-y-1.5 text-xs">
+              <div class="flex items-center justify-between">
+                <span class="text-[var(--color-app-text-muted)] font-semibold">Última marcación:</span>
+                <span class="font-mono font-bold text-[var(--color-brand-accent)]">02/12/2026 • 08:02 hrs (Ingreso)</span>
+              </div>
+              <div class="flex items-center justify-between pt-1 border-t border-[var(--color-app-border)]">
+                <span class="text-[var(--color-app-text-muted)]">Solicitud permiso:</span>
+                <span class="font-semibold text-[var(--color-brand-primary)]">Examen univ. (04/12 • Pendiente)</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="xl:w-2/3 space-y-3">
+            <div class="p-3.5 rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)]">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+                <span class="text-xs font-bold text-[var(--color-app-text)]">
+                  Resumen de Seguimientos • Último: 28/11/2026
+                </span>
+                <span class="text-[11px] font-semibold text-[var(--color-brand-primary)]">
+                  2 fichas por completar
+                </span>
+              </div>
+              <p class="text-xs text-[var(--color-app-text-muted)] leading-relaxed">
+                Resumen: Apoyo en dinámicas lúdicas, registro de observación conductual y acompañamiento a talleres grupales. <strong class="text-[var(--color-app-text)]">Último seguimiento:</strong> Registro de dinámica grupal de expresión emocional en turno tarde.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+              <div class="p-3.5 rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)]">
+                <span class="block text-[10px] font-bold uppercase tracking-wider text-[var(--color-brand-accent)] mb-1.5">
+                  Actividades en las que Participó
+                </span>
+                <ul class="space-y-1 text-xs text-[var(--color-app-text)]">
+                  <li>• Jornada Comunitaria en Calle — Ceja (24/11/2026)</li>
+                </ul>
+              </div>
+
+              <div class="p-3.5 rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-brand-secondary)]/30">
+                <span class="block text-[10px] font-bold uppercase tracking-wider text-[var(--color-brand-secondary)] mb-1.5">
+                  Actividades que Planea Pasar (Viajes / Recreación)
+                </span>
+                <ul class="space-y-1 text-xs text-[var(--color-app-text)]">
+                  <li>• <strong>Caminata Recreativa Achocalla</strong> (19/12/2026)</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center justify-end gap-2 pt-1">
+              <a href="#asignacion-marcaciones-permisos"
+                 class="px-3 py-1.5 text-xs font-semibold rounded-lg bg-[var(--color-brand-primary)] text-white hover:bg-[var(--color-brand-primary-hover)]">
+                Revisar solicitud de permiso
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- PERSONA 3: PERSONAL DE SALUD / APOYO INTEGRAL -->
+      <div class="rounded-2xl bg-[var(--color-app-surface)] border border-[var(--color-app-border)] p-5">
+        <div class="flex flex-col xl:flex-row xl:items-start xl:justify-between gap-5">
+
+          <div class="xl:w-1/3 space-y-3.5">
+            <div class="flex items-center gap-3.5">
+              <div class="w-14 h-14 rounded-2xl bg-[var(--color-brand-accent)]/15 text-[var(--color-brand-accent)] font-bold flex items-center justify-center text-base shrink-0 border border-[var(--color-brand-accent)]/30">
+                SC
+              </div>
+              <div>
+                <div class="flex flex-wrap items-center gap-1.5">
+                  <span class="px-2 py-0.5 text-[10px] font-bold rounded bg-[var(--color-brand-accent)]/15 text-[var(--color-brand-accent)]">
+                    Salud / Apoyo Integral
+                  </span>
+                  <span class="px-2 py-0.5 text-[10px] font-semibold rounded bg-[var(--color-brand-secondary)]/15 text-[var(--color-brand-secondary)]">
+                    En ruta / campo
+                  </span>
+                </div>
+                <h3 class="text-base font-bold text-[var(--color-app-text)] mt-0.5">Lic. Sonia Choque</h3>
+                <p class="text-xs font-medium text-[var(--color-brand-accent)]">Enfermería y Control de Vacunas</p>
+                <p class="text-[11px] text-[var(--color-app-text-muted)]">Área Salud Integral • Centros El Alto / Río Seco</p>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-2.5 text-xs">
+              <div class="p-2.5 rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)]">
+                <span class="block text-[10px] uppercase tracking-wider text-[var(--color-app-text-muted)]">Estudiantes a cargo</span>
+                <span class="text-base font-bold text-[var(--color-app-text)]">60 chicos</span>
+              </div>
+              <div class="p-2.5 rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)]">
+                <span class="block text-[10px] uppercase tracking-wider text-[var(--color-app-text-muted)]">Seguimientos</span>
+                <span class="text-base font-bold text-[var(--color-brand-accent)]">60 / 60 al día</span>
+              </div>
+            </div>
+
+            <div class="p-3 rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] space-y-1.5 text-xs">
+              <div class="flex items-center justify-between">
+                <span class="text-[var(--color-app-text-muted)] font-semibold">Última marcación:</span>
+                <span class="font-mono font-bold text-[var(--color-brand-accent)]">02/12/2026 • 07:45 hrs (Ingreso)</span>
+              </div>
+              <div class="flex items-center justify-between pt-1 border-t border-[var(--color-app-border)]">
+                <span class="text-[var(--color-app-text-muted)]">Permisos:</span>
+                <span class="font-medium text-[var(--color-app-text)]">Sin pendientes</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="xl:w-2/3 space-y-3">
+            <div class="p-3.5 rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)]">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+                <span class="text-xs font-bold text-[var(--color-app-text)]">
+                  Resumen de Seguimientos • Último: 30/11/2026
+                </span>
+                <span class="text-[11px] font-semibold text-[var(--color-brand-accent)]">
+                  Esquema de vacunas actualizado
+                </span>
+              </div>
+              <p class="text-xs text-[var(--color-app-text-muted)] leading-relaxed">
+                Resumen: Revisión de carnets de vacunación, control de talla/peso y coordinación preventiva de salud para los beneficiarios. <strong class="text-[var(--color-app-text)]">Último seguimiento:</strong> Verificación de refuerzos de vacunación y alerta médica a tutores del Centro Río Seco.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+              <div class="p-3.5 rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)]">
+                <span class="block text-[10px] font-bold uppercase tracking-wider text-[var(--color-brand-accent)] mb-1.5">
+                  Actividades en las que Participó
+                </span>
+                <ul class="space-y-1 text-xs text-[var(--color-app-text)]">
+                  <li>• Feria de Salud Preventiva — Senkata (14/11/2026)</li>
+                </ul>
+              </div>
+
+              <div class="p-3.5 rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-brand-secondary)]/30">
+                <span class="block text-[10px] font-bold uppercase tracking-wider text-[var(--color-brand-secondary)] mb-1.5">
+                  Actividades que Planea Pasar (Viajes / Excursiones)
+                </span>
+                <ul class="space-y-1 text-xs text-[var(--color-app-text)]">
+                  <li>• <strong>Campamento Lago Titicaca</strong> (12/12/2026 — Salud y botiquín)</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- PERSONA 4: PERSONAL DE MANTENIMIENTO -->
+      <div class="rounded-2xl bg-[var(--color-app-surface)] border border-[var(--color-app-border)] p-5">
+        <div class="flex flex-col xl:flex-row xl:items-center xl:justify-between gap-4">
+
+          <div class="flex items-center gap-3.5">
+            <div class="w-12 h-12 rounded-2xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)] font-bold flex items-center justify-center text-sm shrink-0">
+              RQ
+            </div>
+            <div>
+              <div class="flex flex-wrap items-center gap-1.5">
+                <span class="px-2 py-0.5 text-[10px] font-bold rounded bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]">
+                  Mantenimiento
+                </span>
+                <span class="px-2 py-0.5 text-[10px] font-semibold rounded bg-[var(--color-brand-accent)]/15 text-[var(--color-brand-accent)]">
+                  Presente hoy
+                </span>
+              </div>
+              <h3 class="text-sm font-bold text-[var(--color-app-text)] mt-0.5">Roberto Quispe Callisaya</h3>
+              <p class="text-xs text-[var(--color-app-text-muted)]">
+                Encargado de Mantenimiento y Logística • Área Infraestructura • Centro Senkata
+              </p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs flex-1 xl:max-w-3xl">
+            <div class="p-2.5 rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)]">
+              <span class="block text-[10px] text-[var(--color-app-text-muted)]">Seguimiento / Reporte</span>
+              <span class="font-semibold text-[var(--color-app-text)]">Acondicionamiento aulas y logística de salidas</span>
+            </div>
+            <div class="p-2.5 rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)]">
+              <span class="block text-[10px] text-[var(--color-app-text-muted)]">Actividades (Pasadas / Futuras)</span>
+              <span class="font-semibold text-[var(--color-brand-secondary)]">Apoyo logístico Campamento (12/12)</span>
+            </div>
+            <div class="p-2.5 rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)]">
+              <span class="block text-[10px] text-[var(--color-app-text-muted)]">Última Marcación</span>
+              <span class="font-mono font-bold text-[var(--color-brand-accent)]">02/12/2026 • 07:30 hrs</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+
+    <!-- PANELES OPERATIVOS: ALTA DE PERSONAL + ASIGNAR ÁREA, MARCACIONES Y PERMISOS -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 pt-2">
+
+      <!-- COLUMNA IZQUIERDA (6 COLS): DAR DE ALTA EMPLEADO, PASANTE, MANTENIMIENTO O SALUD/INTEGRAL -->
+      <div id="alta-personal" class="lg:col-span-6 rounded-2xl bg-[var(--color-app-surface)] border border-[var(--color-app-border)] p-6">
+        <div class="flex items-center justify-between pb-4 mb-5 border-b border-[var(--color-app-border)]">
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-[var(--color-brand-primary)]">
+              Incorporación al Equipo
+            </span>
+            <h2 class="text-lg font-bold text-[var(--color-app-text)]">
+              Dar de Alta Personal
+            </h2>
+            <p class="text-xs text-[var(--color-app-text-muted)]">
+              Registra un nuevo empleado, pasante, mantenimiento o personal de salud / apoyo integral con su fotografía.
+            </p>
+          </div>
+        </div>
+
+        <form class="space-y-4">
+          <!-- Subir fotografía de la persona -->
+          <div class="p-3.5 rounded-xl bg-[var(--color-app-bg)] border border-dashed border-[var(--color-app-border)] flex items-center gap-4">
+            <div class="w-14 h-14 rounded-2xl bg-[var(--color-brand-secondary)]/10 text-[var(--color-brand-secondary)] flex items-center justify-center shrink-0">
+              <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z" />
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M15 13a3 3 0 11-6 0 3 3 0 016 0z" />
+              </svg>
+            </div>
+            <div class="flex-1">
+              <p class="text-xs font-bold text-[var(--color-app-text)]">Fotografía del Colaborador / Pasante</p>
+              <p class="text-[11px] text-[var(--color-app-text-muted)]">JPG o PNG • Se muestra en su ficha, credencial y lista de personal.</p>
+              <button type="button"
+                      class="mt-1.5 px-3 py-1 text-xs font-semibold rounded-lg bg-[var(--color-brand-secondary)]/10 text-[var(--color-brand-secondary)] hover:bg-[var(--color-brand-secondary)] hover:text-white">
+                Subir fotografía
+              </button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+            <div>
+              <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">Nombres y Apellidos</label>
+              <input type="text"
+                     placeholder="Ej. Gabriela Mamani Condori"
+                     class="w-full px-3.5 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]" />
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">Tipo de Vinculación</label>
+              <select class="w-full px-3.5 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]">
+                <option>Empleado</option>
+                <option>Pasante</option>
+                <option>Personal de Salud / Apoyo Integral</option>
+                <option>Personal de Mantenimiento</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5">
+            <div>
+              <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">Cargo</label>
+              <input type="text"
+                     placeholder="Ej. Psicóloga / Pasante / Aux. Salud"
+                     class="w-full px-3 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]" />
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">Área de Trabajo</label>
+              <select class="w-full px-3 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]">
+                <option>Psicología</option>
+                <option>Salud y Vacunas (Integral)</option>
+                <option>Apoyo Pedagógico</option>
+                <option>Trabajo Social</option>
+                <option>Mantenimiento e Infraestructura</option>
+              </select>
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">Centro Asignado</label>
+              <select class="w-full px-3 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]">
+                <option>Centro El Alto</option>
+                <option>Centro Distrital Río Seco</option>
+                <option>Centro Comunitario Senkata</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+            <div>
+              <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">Estudiantes Iniciales a Cargo</label>
+              <input type="number"
+                     value="0"
+                     class="w-full px-3.5 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]" />
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">Teléfono / Contacto</label>
+              <input type="text"
+                     placeholder="+591 700-00000"
+                     class="w-full px-3.5 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]" />
+            </div>
+          </div>
+
+          <div class="flex items-center justify-end gap-3 pt-3 border-t border-[var(--color-app-border)]">
+            <button type="button"
+                    class="px-4 py-2 text-xs font-medium rounded-xl border border-[var(--color-app-border)] text-[var(--color-app-text)] hover:bg-[var(--color-app-bg)]">
+              Limpiar
+            </button>
+            <button type="button"
+                    class="px-5 py-2 text-xs font-semibold rounded-xl bg-[var(--color-brand-primary)] hover:bg-[var(--color-brand-primary-hover)] text-white shadow-sm">
+              Registrar Alta de Personal
+            </button>
+          </div>
+        </form>
+      </div>
+
+      <!-- COLUMNA DERECHA (6 COLS): ASIGNAR ÁREA, ÚLTIMAS MARCACIONES Y SOLICITUDES DE PERMISO -->
+      <div id="asignacion-marcaciones-permisos" class="lg:col-span-6 space-y-6">
+
+        <!-- Bloque Asignar Área de Trabajo y Estudiantes -->
+        <div class="rounded-2xl bg-[var(--color-app-surface)] border border-[var(--color-app-border)] p-6">
+          <div class="pb-3.5 mb-4 border-b border-[var(--color-app-border)]">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-[var(--color-brand-secondary)]">
+              Organización y Carga
+            </span>
+            <h3 class="text-base font-bold text-[var(--color-app-text)]">
+              Asignar Área de Trabajo y Estudiantes a Cargo
+            </h3>
+          </div>
+
+          <form class="grid grid-cols-1 sm:grid-cols-3 gap-3 items-end">
+            <div>
+              <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">Persona</label>
+              <select class="w-full px-3 py-2 text-xs rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]">
+                <option>Univ. Diego Mendoza (Pasante)</option>
+                <option>Lic. Ana Martínez (Psicología)</option>
+                <option>Lic. Sonia Choque (Salud)</option>
+                <option>Roberto Quispe (Mantenimiento)</option>
+              </select>
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">Nueva Área Asignada</label>
+              <select class="w-full px-3 py-2 text-xs rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]">
+                <option>Área Psicología</option>
+                <option>Área Salud y Vacunas (Integral)</option>
+                <option>Apoyo Pedagógico</option>
+                <option>Mantenimiento e Infraestructura</option>
+              </select>
+            </div>
+
+            <div>
+              <button type="button"
+                      class="w-full py-2 px-3 text-xs font-semibold rounded-xl bg-[var(--color-brand-secondary)] text-white hover:opacity-95">
+                Asignar Área
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Bloque Últimas Marcaciones y Solicitudes de Permiso -->
+        <div class="rounded-2xl bg-[var(--color-app-surface)] border border-[var(--color-app-border)] p-6">
+          <div class="flex items-center justify-between pb-3.5 mb-4 border-b border-[var(--color-app-border)]">
+            <div>
+              <span class="text-[11px] font-bold uppercase tracking-wider text-[var(--color-brand-accent)]">
+                Presencia y Solicitudes
+              </span>
+              <h3 class="text-base font-bold text-[var(--color-app-text)]">
+                Últimas Marcaciones y Solicitudes de Permiso
+              </h3>
+            </div>
+            <span class="px-2.5 py-0.5 text-xs font-semibold rounded-full bg-[var(--color-brand-primary)]/15 text-[var(--color-brand-primary)]">
+              3 permisos pendientes
+            </span>
+          </div>
+
+          <div class="space-y-3 text-xs">
+            <!-- Marcación reciente -->
+            <div class="p-3 rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <p class="font-bold text-[var(--color-app-text)]">Lic. Ana Martínez • Ingreso 07:54 hrs</p>
+                <p class="text-[11px] text-[var(--color-app-text-muted)]">Biométrico / Control Centro El Alto • Hoy 02/12/2026</p>
+              </div>
+              <span class="px-2.5 py-1 rounded-full font-semibold bg-[var(--color-brand-accent)]/15 text-[var(--color-brand-accent)]">
+                A tiempo
+              </span>
+            </div>
+
+            <!-- Solicitud de permiso pendiente -->
+            <div class="p-3 rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-brand-primary)]/40 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2.5">
+              <div>
+                <p class="font-bold text-[var(--color-app-text)]">
+                  Permiso: Univ. Diego Mendoza (Pasante)
+                </p>
+                <p class="text-[11px] text-[var(--color-app-text-muted)]">
+                  Motivo: Evaluación académica universitaria • Fecha: 04/12/2026 (08:00 a 12:00)
+                </p>
+              </div>
+              <div class="flex items-center gap-1.5 shrink-0">
+                <button type="button"
+                        class="px-2.5 py-1 font-semibold rounded-lg bg-[var(--color-brand-accent)] text-white">
+                  Aprobar
+                </button>
+                <button type="button"
+                        class="px-2.5 py-1 font-medium rounded-lg border border-[var(--color-app-border)] text-[var(--color-app-text-muted)] hover:text-[var(--color-brand-primary)]">
+                  Rechazar
+                </button>
+              </div>
+            </div>
+
+            <!-- Marcación en campo -->
+            <div class="p-3 rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <p class="font-bold text-[var(--color-app-text)]">Lic. Sonia Choque (Salud) • Ingreso 07:45 hrs</p>
+                <p class="text-[11px] text-[var(--color-app-text-muted)]">Control de vacunas en campo • Centro Río Seco</p>
+              </div>
+              <span class="px-2.5 py-1 rounded-full font-semibold bg-[var(--color-brand-secondary)]/15 text-[var(--color-brand-secondary)]">
+                En campo
+              </span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+</div>

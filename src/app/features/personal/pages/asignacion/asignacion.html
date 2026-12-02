@@ -1,0 +1,566 @@
+<div class="min-h-screen bg-[var(--color-app-bg)] text-[var(--color-app-text)] p-4 sm:p-6 lg:p-8">
+
+  <div class="max-w-7xl mx-auto space-y-6">
+
+    <!-- ENCABEZADO DE PÁGINA -->
+    <div class="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
+      <div>
+        <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[var(--color-brand-secondary)] mb-1">
+          <span>Fundación Palliri</span>
+          <span>•</span>
+          <span>Control de Destinos, Carga y Movilidad</span>
+        </div>
+        <h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-[var(--color-app-text)]">
+          Asignaciones del Personal
+        </h1>
+        <p class="text-sm text-[var(--color-app-text-muted)] mt-1">
+          Edita cargos, áreas, centros, estudiantes a cargo, reclutamientos y salidas de viajes o recreación de cada colaborador, pasante o apoyo integral.
+        </p>
+      </div>
+
+      <!-- ACCIONES PRINCIPALES -->
+      <div class="flex flex-wrap items-center gap-3">
+        <a href="#reclutamiento-movilidad"
+           class="inline-flex items-center gap-2 px-4 py-2.5 text-sm font-semibold rounded-xl bg-[var(--color-brand-secondary)] text-white hover:opacity-95 shadow-sm transition-colors">
+          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 002 2h1.5a2.5 2.5 0 002.5-2.5V11a2 2 0 012-2h1.065" />
+          </svg>
+          <span>Reclutamientos y salidas / viajes</span>
+        </a>
+
+        <a href="#editar-asignacion"
+           class="inline-flex items-center gap-2 px-4 py-2.5 text-sm font-semibold rounded-xl bg-[var(--color-brand-primary)] hover:bg-[var(--color-brand-primary-hover)] text-white shadow-sm transition-colors">
+          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z" />
+          </svg>
+          <span>Editar asignación</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- INDICADORES RESUMEN (KPIs) -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+      <div class="p-5 rounded-2xl bg-[var(--color-app-surface)] border border-[var(--color-app-border)]">
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-bold uppercase tracking-wider text-[var(--color-app-text-muted)]">
+            Asignaciones Activas
+          </span>
+          <span class="w-3 h-3 rounded-full bg-[var(--color-brand-secondary)]"></span>
+        </div>
+        <p class="text-3xl font-bold mt-2 text-[var(--color-app-text)]">24</p>
+        <p class="text-xs text-[var(--color-brand-secondary)] font-medium mt-1">
+          Con cargo, área y centro vigentes
+        </p>
+      </div>
+
+      <div class="p-5 rounded-2xl bg-[var(--color-app-surface)] border border-[var(--color-app-border)]">
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-bold uppercase tracking-wider text-[var(--color-app-text-muted)]">
+            Reclutamientos / Cupos
+          </span>
+          <span class="w-3 h-3 rounded-full bg-[var(--color-brand-primary)]"></span>
+        </div>
+        <p class="text-3xl font-bold mt-2 text-[var(--color-brand-primary)]">5 Activos</p>
+        <p class="text-xs text-[var(--color-app-text-muted)] mt-1">
+          2 pasantías • 2 apoyo integral • 1 taller
+        </p>
+      </div>
+
+      <div class="p-5 rounded-2xl bg-[var(--color-app-surface)] border border-[var(--color-app-border)]">
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-bold uppercase tracking-wider text-[var(--color-app-text-muted)]">
+            Salidas / Viajes Asignados
+          </span>
+          <span class="w-3 h-3 rounded-full bg-[var(--color-brand-accent)]"></span>
+        </div>
+        <p class="text-3xl font-bold mt-2 text-[var(--color-brand-accent)]">2 Salidas</p>
+        <p class="text-xs text-[var(--color-app-text-muted)] mt-1">
+          Campamento Lago Titicaca y Achocalla
+        </p>
+      </div>
+
+      <div class="p-5 rounded-2xl bg-[var(--color-app-surface)] border border-[var(--color-app-border)]">
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-bold uppercase tracking-wider text-[var(--color-app-text-muted)]">
+            Cambios Recientes
+          </span>
+          <svg class="w-4 h-4 text-[var(--color-brand-secondary)]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+          </svg>
+        </div>
+        <p class="text-3xl font-bold mt-2 text-[var(--color-app-text)]">7</p>
+        <p class="text-xs text-[var(--color-brand-secondary)] font-medium mt-1">
+          Reasignaciones o comisiones este mes
+        </p>
+      </div>
+    </div>
+
+    <!-- BARRA DE FILTROS Y BÚSQUEDA -->
+    <div class="p-4 rounded-2xl bg-[var(--color-app-surface)] border border-[var(--color-app-border)]">
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+
+        <div class="flex flex-wrap items-center gap-1.5 bg-[var(--color-app-bg)] p-1.5 rounded-xl border border-[var(--color-app-border)]">
+          <button type="button"
+                  class="px-3.5 py-1.5 text-xs font-semibold rounded-lg bg-[var(--color-brand-secondary)] text-white">
+            Todas las asignaciones (24)
+          </button>
+          <button type="button"
+                  class="px-3.5 py-1.5 text-xs font-medium rounded-lg text-[var(--color-app-text-muted)] hover:text-[var(--color-app-text)]">
+            En viajes / recreación (9)
+          </button>
+          <button type="button"
+                  class="px-3.5 py-1.5 text-xs font-medium rounded-lg text-[var(--color-app-text-muted)] hover:text-[var(--color-app-text)]">
+            En reclutamiento / inducción (5)
+          </button>
+          <button type="button"
+                  class="px-3.5 py-1.5 text-xs font-medium rounded-lg text-[var(--color-app-text-muted)] hover:text-[var(--color-app-text)]">
+            Multi-centro (6)
+          </button>
+        </div>
+
+        <div class="flex flex-col sm:flex-row gap-3">
+          <select class="px-3.5 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)] focus:outline-none focus:border-[var(--color-brand-primary)]">
+            <option>Filtrar por centro...</option>
+            <option>Centro El Alto (Sede Central)</option>
+            <option>Centro Distrital Río Seco</option>
+            <option>Centro Comunitario Senkata</option>
+            <option>Centro Taller Juvenil Villa Adela</option>
+          </select>
+
+          <div class="relative min-w-[230px]">
+            <input type="text"
+                   placeholder="Buscar persona, cargo, área o viaje..."
+                   class="w-full pl-9 pr-3 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)] placeholder-[var(--color-app-text-muted)] focus:outline-none focus:border-[var(--color-brand-primary)]" />
+            <svg class="w-4 h-4 text-[var(--color-app-text-muted)] absolute left-3 top-2.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+            </svg>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- TABLA PRINCIPAL DE ASIGNACIONES EDITABLES POR PERSONA -->
+    <div class="rounded-2xl bg-[var(--color-app-surface)] border border-[var(--color-app-border)] overflow-hidden">
+      <div class="px-6 py-4 border-b border-[var(--color-app-border)] flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+        <div>
+          <h2 class="text-base font-bold text-[var(--color-app-text)]">Matriz de Asignaciones del Personal</h2>
+          <p class="text-xs text-[var(--color-app-text-muted)]">Consulta y edita cargo, área, centro, reclutamientos, estudiantes y salidas de viajes o recreación.</p>
+        </div>
+        <span class="text-xs font-semibold text-[var(--color-brand-secondary)]">
+          24 registros activos
+        </span>
+      </div>
+
+      <div class="overflow-x-auto">
+        <table class="w-full text-left border-collapse">
+          <thead>
+          <tr class="border-b border-[var(--color-app-border)] bg-[var(--color-app-bg)]/80 text-[11px] font-bold uppercase tracking-wider text-[var(--color-app-text-muted)]">
+            <th class="py-3.5 px-5">Colaborador / Personal</th>
+            <th class="py-3.5 px-4">Cargo y Área</th>
+            <th class="py-3.5 px-4">Centro(s) y Estudiantes</th>
+            <th class="py-3.5 px-4">Reclutamientos / Salidas / Viajes</th>
+            <th class="py-3.5 px-5 text-right">Editar</th>
+          </tr>
+          </thead>
+
+          <tbody class="divide-y divide-[var(--color-app-border)] text-sm">
+
+          <!-- FILA 1 -->
+          <tr class="hover:bg-[var(--color-app-bg)]/60 transition-colors">
+            <td class="py-4 px-5">
+              <div class="flex items-center gap-3">
+                <img src="https://flowbite.com/docs/images/people/profile-picture-5.jpg"
+                     alt="Lic. Ana Martínez"
+                     class="w-10 h-10 rounded-full object-cover border border-[var(--color-brand-primary)] shrink-0" />
+                <div>
+                  <div class="font-bold text-[var(--color-app-text)]">Lic. Ana Martínez</div>
+                  <div class="text-xs text-[var(--color-app-text-muted)]">Empleado • Desde 03/2023</div>
+                </div>
+              </div>
+            </td>
+
+            <td class="py-4 px-4">
+              <div class="text-xs font-bold text-[var(--color-app-text)]">Psicóloga Senior / Jefa de Área</div>
+              <span class="inline-block mt-1 px-2 py-0.5 rounded text-[10px] font-semibold bg-[var(--color-brand-secondary)]/10 text-[var(--color-brand-secondary)]">
+                  Área de Psicología
+                </span>
+            </td>
+
+            <td class="py-4 px-4">
+              <div class="text-xs font-semibold text-[var(--color-app-text)]">Centro El Alto (Sede Central)</div>
+              <div class="text-[11px] text-[var(--color-app-text-muted)]">28 estudiantes a cargo • Turno completo</div>
+            </td>
+
+            <td class="py-4 px-4">
+              <div class="space-y-1 text-xs">
+                <div>
+                    <span class="px-2 py-0.5 rounded text-[10px] font-semibold bg-[var(--color-brand-accent)]/15 text-[var(--color-brand-accent)]">
+                      Reclutamiento: Tutora de 2 pasantes
+                    </span>
+                </div>
+                <div class="text-[11px] text-[var(--color-app-text)]">
+                  <strong>Viaje / Recreación:</strong> Campamento Lago Titicaca (12/12) y Caminata Achocalla (19/12)
+                </div>
+              </div>
+            </td>
+
+            <td class="py-4 px-5 text-right">
+              <a href="#editar-asignacion"
+                 class="px-3 py-1.5 text-xs font-semibold rounded-lg bg-[var(--color-brand-primary)]/15 text-[var(--color-brand-primary)] hover:bg-[var(--color-brand-primary)] hover:text-white transition-colors">
+                Editar todo
+              </a>
+            </td>
+          </tr>
+
+          <!-- FILA 2 -->
+          <tr class="hover:bg-[var(--color-app-bg)]/60 transition-colors">
+            <td class="py-4 px-5">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-[var(--color-brand-secondary)]/15 text-[var(--color-brand-secondary)] font-bold flex items-center justify-center text-xs shrink-0">
+                  DM
+                </div>
+                <div>
+                  <div class="font-bold text-[var(--color-app-text)]">Univ. Diego Mendoza Mamani</div>
+                  <div class="text-xs text-[var(--color-app-text-muted)]">Pasante • Reclutado 10/2026</div>
+                </div>
+              </div>
+            </td>
+
+            <td class="py-4 px-4">
+              <div class="text-xs font-bold text-[var(--color-app-text)]">Pasante de Apoyo Integral</div>
+              <span class="inline-block mt-1 px-2 py-0.5 rounded text-[10px] font-semibold bg-[var(--color-brand-primary)]/15 text-[var(--color-brand-primary)]">
+                  Área de Psicología
+                </span>
+            </td>
+
+            <td class="py-4 px-4">
+              <div class="text-xs font-semibold text-[var(--color-app-text)]">Centro El Alto</div>
+              <div class="text-[11px] text-[var(--color-app-text-muted)]">12 estudiantes a cargo • En inducción</div>
+            </td>
+
+            <td class="py-4 px-4">
+              <div class="space-y-1 text-xs">
+                <div>
+                    <span class="px-2 py-0.5 rounded text-[10px] font-semibold bg-[var(--color-brand-secondary)]/15 text-[var(--color-brand-secondary)]">
+                      Reclutamiento: Convenio UPEA (3 meses)
+                    </span>
+                </div>
+                <div class="text-[11px] text-[var(--color-app-text)]">
+                  <strong>Recreación:</strong> Caminata Recreativa Achocalla (19/12)
+                </div>
+              </div>
+            </td>
+
+            <td class="py-4 px-5 text-right">
+              <a href="#editar-asignacion"
+                 class="px-3 py-1.5 text-xs font-semibold rounded-lg bg-[var(--color-brand-primary)]/15 text-[var(--color-brand-primary)] hover:bg-[var(--color-brand-primary)] hover:text-white transition-colors">
+                Editar todo
+              </a>
+            </td>
+          </tr>
+
+          <!-- FILA 3 -->
+          <tr class="hover:bg-[var(--color-app-bg)]/60 transition-colors">
+            <td class="py-4 px-5">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-[var(--color-brand-accent)]/15 text-[var(--color-brand-accent)] font-bold flex items-center justify-center text-xs shrink-0">
+                  SC
+                </div>
+                <div>
+                  <div class="font-bold text-[var(--color-app-text)]">Lic. Sonia Choque</div>
+                  <div class="text-xs text-[var(--color-app-text-muted)]">Salud / Apoyo Integral</div>
+                </div>
+              </div>
+            </td>
+
+            <td class="py-4 px-4">
+              <div class="text-xs font-bold text-[var(--color-app-text)]">Enfermería y Control de Vacunas</div>
+              <span class="inline-block mt-1 px-2 py-0.5 rounded text-[10px] font-semibold bg-[var(--color-brand-accent)]/15 text-[var(--color-brand-accent)]">
+                  Salud Integral y Vacunas
+                </span>
+            </td>
+
+            <td class="py-4 px-4">
+              <div class="text-xs font-semibold text-[var(--color-app-text)]">El Alto, Río Seco y Senkata</div>
+              <div class="text-[11px] text-[var(--color-app-text-muted)]">60 estudiantes en control sanitario</div>
+            </td>
+
+            <td class="py-4 px-4">
+              <div class="space-y-1 text-xs">
+                <div>
+                    <span class="px-2 py-0.5 rounded text-[10px] font-medium bg-[var(--color-app-bg)] border border-[var(--color-app-border)]">
+                      Reclutamiento: Apoyo vacunación abierta
+                    </span>
+                </div>
+                <div class="text-[11px] text-[var(--color-app-text)]">
+                  <strong>Viaje / Excursión:</strong> Campamento Lago Titicaca (12/12 — Salud)
+                </div>
+              </div>
+            </td>
+
+            <td class="py-4 px-5 text-right">
+              <a href="#editar-asignacion"
+                 class="px-3 py-1.5 text-xs font-semibold rounded-lg bg-[var(--color-brand-primary)]/15 text-[var(--color-brand-primary)] hover:bg-[var(--color-brand-primary)] hover:text-white transition-colors">
+                Editar todo
+              </a>
+            </td>
+          </tr>
+
+          <!-- FILA 4 -->
+          <tr class="hover:bg-[var(--color-app-bg)]/60 transition-colors">
+            <td class="py-4 px-5">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)] font-bold flex items-center justify-center text-xs shrink-0">
+                  RQ
+                </div>
+                <div>
+                  <div class="font-bold text-[var(--color-app-text)]">Roberto Quispe Callisaya</div>
+                  <div class="text-xs text-[var(--color-app-text-muted)]">Mantenimiento y Logística</div>
+                </div>
+              </div>
+            </td>
+
+            <td class="py-4 px-4">
+              <div class="text-xs font-bold text-[var(--color-app-text)]">Encargado de Mantenimiento y Logística</div>
+              <span class="inline-block mt-1 px-2 py-0.5 rounded text-[10px] font-medium bg-[var(--color-app-bg)] border border-[var(--color-app-border)]">
+                  Mantenimiento y Logística
+                </span>
+            </td>
+
+            <td class="py-4 px-4">
+              <div class="text-xs font-semibold text-[var(--color-app-text)]">Centro Senkata + Villa Adela</div>
+              <div class="text-[11px] text-[var(--color-app-text-muted)]">Acondicionamiento de sedes</div>
+            </td>
+
+            <td class="py-4 px-4">
+              <div class="space-y-1 text-xs">
+                <div>
+                    <span class="px-2 py-0.5 rounded text-[10px] font-semibold bg-[var(--color-brand-primary)]/15 text-[var(--color-brand-primary)]">
+                      Reclutamiento: 1 auxiliar técnico
+                    </span>
+                </div>
+                <div class="text-[11px] text-[var(--color-app-text)]">
+                  <strong>Viaje / Excursión:</strong> Campamento Lago Titicaca (12/12 — Logística)
+                </div>
+              </div>
+            </td>
+
+            <td class="py-4 px-5 text-right">
+              <a href="#editar-asignacion"
+                 class="px-3 py-1.5 text-xs font-semibold rounded-lg bg-[var(--color-brand-primary)]/15 text-[var(--color-brand-primary)] hover:bg-[var(--color-brand-primary)] hover:text-white transition-colors">
+                Editar todo
+              </a>
+            </td>
+          </tr>
+
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- PANELES OPERATIVOS: EDITAR ASIGNACIÓN COMPLETA + RECLUTAMIENTOS Y SALIDAS / VIAJES -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 pt-2">
+
+      <!-- COLUMNA IZQUIERDA (7 COLS): EDITAR CARGO, ÁREA, CENTRO, RECLUTAMIENTO Y VIAJES DE UNA PERSONA -->
+      <div id="editar-asignacion" class="lg:col-span-7 rounded-2xl bg-[var(--color-app-surface)] border border-[var(--color-app-border)] p-6">
+        <div class="flex items-center justify-between pb-4 mb-5 border-b border-[var(--color-app-border)]">
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-[var(--color-brand-primary)]">
+              Edición Integral de Asignación
+            </span>
+            <h2 class="text-lg font-bold text-[var(--color-app-text)]">
+              Editar Cargo, Área, Centro, Reclutamiento y Salidas
+            </h2>
+            <p class="text-xs text-[var(--color-app-text-muted)]">
+              Modifica el destino laboral, estudiantes a cargo, etapa de reclutamiento y viajes o actividades recreativas asignadas.
+            </p>
+          </div>
+          <span class="px-2.5 py-1 text-xs font-mono font-semibold rounded-lg bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-brand-secondary)]">
+            ASG-2026-024
+          </span>
+        </div>
+
+        <form class="space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+            <div>
+              <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">Persona a Editar</label>
+              <select class="w-full px-3.5 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]">
+                <option>Univ. Diego Mendoza Mamani (Pasante)</option>
+                <option>Lic. Ana Martínez (Psicóloga Senior)</option>
+                <option>Lic. Sonia Choque (Salud / Vacunas)</option>
+                <option>Roberto Quispe Callisaya (Mantenimiento)</option>
+              </select>
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">Estado de Reclutamiento / Vinculación</label>
+              <select class="w-full px-3.5 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]">
+                <option>Activo en pasantía / inducción</option>
+                <option>En proceso de reclutamiento / selección</option>
+                <option>Contrato / asignación regular</option>
+                <option>Comisión temporal / viaje</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5">
+            <div>
+              <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">Cargo</label>
+              <select class="w-full px-3 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]">
+                <option>Pasante de Apoyo Integral</option>
+                <option>Psicóloga Senior / Jefa de Área</option>
+                <option>Enfermería y Control de Vacunas</option>
+                <option>Encargado de Mantenimiento</option>
+              </select>
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">Área</label>
+              <select class="w-full px-3 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]">
+                <option>Área de Psicología</option>
+                <option>Salud Integral y Vacunas</option>
+                <option>Apoyo Pedagógico</option>
+                <option>Trabajo Social y Familias</option>
+                <option>Mantenimiento y Logística</option>
+              </select>
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">Centro Principal</label>
+              <select class="w-full px-3 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]">
+                <option>Centro El Alto</option>
+                <option>Centro Distrital Río Seco</option>
+                <option>Centro Comunitario Senkata</option>
+                <option>Centro Taller Villa Adela</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+            <div>
+              <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">Estudiantes Asignados a Cargo</label>
+              <input type="number"
+                     value="12"
+                     class="w-full px-3.5 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]" />
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">Viaje / Excursión / Recreación</label>
+              <select class="w-full px-3.5 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]">
+                <option>Caminata Recreativa Achocalla (19/12/2026)</option>
+                <option>Campamento Lago Titicaca (12/12/2026)</option>
+                <option>Visita Cultural Tiwanaku (26/12/2026)</option>
+                <option>Sin salida de viaje asignada</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">
+              Notas de Reclutamiento, Reasignación o Comisión de Viaje
+            </label>
+            <textarea rows="2"
+                      placeholder="Ej. Asignado a salida recreativa en Achocalla como apoyo de grupo; supervisión de pasantía vigente hasta enero..."
+                      class="w-full px-3.5 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]"></textarea>
+          </div>
+
+          <div class="flex items-center justify-end gap-3 pt-2 border-t border-[var(--color-app-border)]">
+            <button type="button"
+                    class="px-4 py-2 text-xs font-medium rounded-xl border border-[var(--color-app-border)] text-[var(--color-app-text)] hover:bg-[var(--color-app-bg)]">
+              Restablecer
+            </button>
+            <button type="button"
+                    class="px-5 py-2 text-xs font-semibold rounded-xl bg-[var(--color-brand-primary)] hover:bg-[var(--color-brand-primary-hover)] text-white shadow-sm">
+              Guardar Cambios de Asignación
+            </button>
+          </div>
+        </form>
+      </div>
+
+      <!-- COLUMNA DERECHA (5 COLS): RECLUTAMIENTOS Y SALIDAS / VIAJES / RECREACIÓN -->
+      <div id="reclutamiento-movilidad" class="lg:col-span-5 rounded-2xl bg-[var(--color-app-surface)] border border-[var(--color-app-border)] p-6 flex flex-col justify-between space-y-5">
+
+        <div class="space-y-4">
+          <div class="pb-3.5 border-b border-[var(--color-app-border)]">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-[var(--color-brand-secondary)]">
+              Convocatorias y Salidas de Campo
+            </span>
+            <h2 class="text-lg font-bold text-[var(--color-app-text)]">
+              Reclutamientos y Viajes / Recreación
+            </h2>
+            <p class="text-xs text-[var(--color-app-text-muted)]">
+              Control rápido de plazas de reclutamiento abiertas y comisiones para viajes, excursiones o actividades recreativas.
+            </p>
+          </div>
+
+          <!-- Salidas / Viajes / Recreación Programados -->
+          <div class="space-y-2.5 text-xs">
+            <span class="block text-[10px] font-bold uppercase tracking-wider text-[var(--color-brand-accent)]">
+              Salidas de Viaje, Excursiones y Recreación
+            </span>
+
+            <div class="p-3 rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)]">
+              <div class="flex items-center justify-between gap-2">
+                <p class="font-bold text-[var(--color-app-text)]">Campamento Lago Titicaca (Viaje)</p>
+                <span class="font-mono text-[11px] font-semibold text-[var(--color-brand-secondary)]">12/12/2026</span>
+              </div>
+              <p class="text-[11px] text-[var(--color-app-text-muted)] mt-0.5">
+                Asignados: Ana Martínez (Psico), Sonia Choque (Salud), Roberto Quispe (Logística)
+              </p>
+            </div>
+
+            <div class="p-3 rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)]">
+              <div class="flex items-center justify-between gap-2">
+                <p class="font-bold text-[var(--color-app-text)]">Caminata Recreativa Achocalla</p>
+                <span class="font-mono text-[11px] font-semibold text-[var(--color-brand-accent)]">19/12/2026</span>
+              </div>
+              <p class="text-[11px] text-[var(--color-app-text-muted)] mt-0.5">
+                Asignados: Ana Martínez, Diego Mendoza (Pasante) + 2 educadores
+              </p>
+            </div>
+          </div>
+
+          <!-- Reclutamientos Activos -->
+          <div class="space-y-2.5 text-xs pt-1">
+            <span class="block text-[10px] font-bold uppercase tracking-wider text-[var(--color-brand-primary)]">
+              Reclutamientos y Plazas en Curso
+            </span>
+
+            <div class="p-3 rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-brand-primary)]/40 flex items-center justify-between gap-2">
+              <div>
+                <p class="font-bold text-[var(--color-app-text)]">2 Pasantes de Apoyo Integral</p>
+                <p class="text-[11px] text-[var(--color-app-text-muted)]">Área Psicología y Pedagógico • Centro El Alto</p>
+              </div>
+              <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-[var(--color-brand-primary)]/15 text-[var(--color-brand-primary)]">
+                Abierto
+              </span>
+            </div>
+
+            <div class="p-3 rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] flex items-center justify-between gap-2">
+              <div>
+                <p class="font-bold text-[var(--color-app-text)]">1 Auxiliar Técnico de Mantenimiento</p>
+                <p class="text-[11px] text-[var(--color-app-text-muted)]">Centro Senkata y Villa Adela</p>
+              </div>
+              <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-[var(--color-brand-secondary)]/15 text-[var(--color-brand-secondary)]">
+                Entrevistas
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <button type="button"
+                class="w-full py-2.5 px-4 text-xs font-semibold rounded-xl bg-[var(--color-brand-secondary)] text-white hover:opacity-95 shadow-sm transition-colors">
+          Registrar Nueva Comisión de Viaje o Reclutamiento
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+</div>
