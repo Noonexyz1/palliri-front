@@ -1,0 +1,679 @@
+<div class="min-h-screen bg-[var(--color-app-bg)] text-[var(--color-app-text)] p-4 sm:p-6 lg:p-8">
+
+  <div class="max-w-7xl mx-auto space-y-6">
+
+    <!-- ENCABEZADO DE PÁGINA -->
+    <div class="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
+      <div>
+        <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[var(--color-brand-secondary)] mb-1">
+          <span>Fundación Palliri</span>
+          <span>•</span>
+          <span>Módulo Académico y Curricular</span>
+        </div>
+        <h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-[var(--color-app-text)]">
+          Planes de Estudio
+        </h1>
+        <p class="text-sm text-[var(--color-app-text-muted)] mt-1">
+          Gestión centralizada de programas formativos, vigencias institucionales, módulos y apoyos integrales al beneficiario.
+        </p>
+      </div>
+
+      <!-- BOTONES DE ACCIÓN -->
+      <div class="flex flex-wrap items-center gap-3">
+        <button type="button"
+                class="inline-flex items-center gap-2 px-4 py-2.5 text-sm font-medium rounded-xl border border-[var(--color-app-border)] bg-[var(--color-app-surface)] text-[var(--color-app-text)] hover:bg-[var(--color-app-bg)] transition-colors">
+          <svg class="w-4 h-4 text-[var(--color-app-text-muted)]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+          </svg>
+          <span>Exportar catálogo</span>
+        </button>
+
+        <a href="#formulario-plan"
+           class="inline-flex items-center gap-2 px-4 py-2.5 text-sm font-semibold rounded-xl bg-[var(--color-brand-primary)] hover:bg-[var(--color-brand-primary-hover)] text-white shadow-sm transition-colors">
+          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4" />
+          </svg>
+          <span>Nuevo plan de estudio</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- INDICADORES RESUMEN (KPIs) -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+      <div class="p-5 rounded-2xl bg-[var(--color-app-surface)] border border-[var(--color-app-border)]">
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-bold uppercase tracking-wider text-[var(--color-app-text-muted)]">
+            Planes Activos
+          </span>
+          <span class="w-3 h-3 rounded-full bg-[var(--color-brand-accent)]"></span>
+        </div>
+        <p class="text-3xl font-bold mt-2 text-[var(--color-app-text)]">4</p>
+        <p class="text-xs text-[var(--color-brand-accent)] font-medium mt-1">
+          Vigentes para inscripción y seguimiento
+        </p>
+      </div>
+
+      <div class="p-5 rounded-2xl bg-[var(--color-app-surface)] border border-[var(--color-app-border)]">
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-bold uppercase tracking-wider text-[var(--color-app-text-muted)]">
+            Por Vencer (30 días)
+          </span>
+          <span class="w-3 h-3 rounded-full bg-[var(--color-brand-primary)]"></span>
+        </div>
+        <p class="text-3xl font-bold mt-2 text-[var(--color-app-text)]">1</p>
+        <p class="text-xs text-[var(--color-brand-primary)] font-medium mt-1">
+          Requiere evaluación o ampliación
+        </p>
+      </div>
+
+      <div class="p-5 rounded-2xl bg-[var(--color-app-surface)] border border-[var(--color-app-border)]">
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-bold uppercase tracking-wider text-[var(--color-app-text-muted)]">
+            Planes Vencidos
+          </span>
+          <span class="w-3 h-3 rounded-full bg-[var(--color-app-text-muted)]"></span>
+        </div>
+        <p class="text-3xl font-bold mt-2 text-[var(--color-app-text)]">2</p>
+        <p class="text-xs text-[var(--color-app-text-muted)] mt-1">
+          Histórico de gestiones anteriores
+        </p>
+      </div>
+
+      <div class="p-5 rounded-2xl bg-[var(--color-app-surface)] border border-[var(--color-app-border)]">
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-bold uppercase tracking-wider text-[var(--color-app-text-muted)]">
+            Estudiantes Activos
+          </span>
+          <svg class="w-4 h-4 text-[var(--color-brand-secondary)]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z" />
+          </svg>
+        </div>
+        <p class="text-3xl font-bold mt-2 text-[var(--color-app-text)]">186</p>
+        <p class="text-xs text-[var(--color-brand-secondary)] font-medium mt-1">
+          Asignados a planes vigentes
+        </p>
+      </div>
+    </div>
+
+    <!-- BARRA DE FILTROS Y BÚSQUEDA -->
+    <div class="p-4 rounded-2xl bg-[var(--color-app-surface)] border border-[var(--color-app-border)]">
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+
+        <!-- Filtros rápidos de estado -->
+        <div class="flex flex-wrap items-center gap-1.5 bg-[var(--color-app-bg)] p-1.5 rounded-xl border border-[var(--color-app-border)]">
+          <button type="button"
+                  class="px-3.5 py-1.5 text-xs font-semibold rounded-lg bg-[var(--color-brand-secondary)] text-white">
+            Todos (7)
+          </button>
+          <button type="button"
+                  class="px-3.5 py-1.5 text-xs font-medium rounded-lg text-[var(--color-app-text-muted)] hover:text-[var(--color-app-text)]">
+            Activos (4)
+          </button>
+          <button type="button"
+                  class="px-3.5 py-1.5 text-xs font-medium rounded-lg text-[var(--color-app-text-muted)] hover:text-[var(--color-app-text)]">
+            Por vencer (1)
+          </button>
+          <button type="button"
+                  class="px-3.5 py-1.5 text-xs font-medium rounded-lg text-[var(--color-app-text-muted)] hover:text-[var(--color-app-text)]">
+            Vencidos (2)
+          </button>
+        </div>
+
+        <!-- Selector de área y buscador -->
+        <div class="flex flex-col sm:flex-row gap-3">
+          <select class="px-3.5 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)] focus:outline-none focus:border-[var(--color-brand-primary)]">
+            <option>Todas las áreas</option>
+            <option>Apoyo Escolar y Nivelación</option>
+            <option>Acompañamiento Psicosocial</option>
+            <option>Formación Técnica y Digital</option>
+            <option>Escuela de Familias</option>
+          </select>
+
+          <div class="relative min-w-[260px]">
+            <input type="text"
+                   placeholder="Buscar por código o nombre del plan..."
+                   class="w-full pl-9 pr-3 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)] placeholder-[var(--color-app-text-muted)] focus:outline-none focus:border-[var(--color-brand-primary)]" />
+            <svg class="w-4 h-4 text-[var(--color-app-text-muted)] absolute left-3 top-2.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+            </svg>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- LISTADO DE PLANES DE ESTUDIO DEFINIDOS -->
+    <div class="rounded-2xl bg-[var(--color-app-surface)] border border-[var(--color-app-border)] overflow-hidden">
+      <div class="px-6 py-4 border-b border-[var(--color-app-border)] flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+        <div>
+          <h2 class="text-base font-bold text-[var(--color-app-text)]">Catálogo de Planes de Estudio Definidos</h2>
+          <p class="text-xs text-[var(--color-app-text-muted)]">Control de vigencia, módulos académicos y apoyos integrales por programa.</p>
+        </div>
+        <span class="text-xs font-medium text-[var(--color-app-text-muted)]">
+          Gestión Institucional 2025 – 2027
+        </span>
+      </div>
+
+      <div class="overflow-x-auto">
+        <table class="w-full text-left border-collapse">
+          <thead>
+          <tr class="border-b border-[var(--color-app-border)] bg-[var(--color-app-bg)]/80 text-[11px] font-bold uppercase tracking-wider text-[var(--color-app-text-muted)]">
+            <th class="py-3.5 px-5">Plan de Estudio</th>
+            <th class="py-3.5 px-4">Periodo de Vigencia</th>
+            <th class="py-3.5 px-4">Apoyo Integral Incluido</th>
+            <th class="py-3.5 px-4">Estado</th>
+            <th class="py-3.5 px-5 text-right">Opciones</th>
+          </tr>
+          </thead>
+
+          <tbody class="divide-y divide-[var(--color-app-border)] text-sm">
+
+          <!-- FILA 1: ACTIVO -->
+          <tr class="hover:bg-[var(--color-app-bg)]/60 transition-colors">
+            <td class="py-4 px-5">
+              <div class="font-semibold text-[var(--color-app-text)]">
+                Reforzamiento Escolar Integral y Comprensión Lectora
+              </div>
+              <div class="text-xs text-[var(--color-app-text-muted)] mt-0.5">
+                Código: <span class="font-mono font-semibold text-[var(--color-brand-secondary)]">PE-PAL-2026-01</span>
+                • 6 módulos • 180 hrs
+              </div>
+            </td>
+            <td class="py-4 px-4">
+              <div class="text-xs font-semibold text-[var(--color-app-text)]">01/02/2026 — 15/12/2026</div>
+              <div class="text-[11px] text-[var(--color-brand-accent)] mt-0.5">Vigente • 84 estudiantes</div>
+            </td>
+            <td class="py-4 px-4">
+              <div class="flex flex-wrap gap-1.5">
+                  <span class="px-2 py-0.5 rounded-md text-[11px] font-medium bg-[var(--color-brand-secondary)]/10 text-[var(--color-brand-secondary)]">
+                    Psicológico (24h)
+                  </span>
+                <span class="px-2 py-0.5 rounded-md text-[11px] font-medium bg-[var(--color-brand-accent)]/15 text-[var(--color-brand-accent)]">
+                    Médico y Vacunas
+                  </span>
+                <span class="px-2 py-0.5 rounded-md text-[11px] font-medium bg-[var(--color-brand-primary)]/15 text-[var(--color-brand-primary)]">
+                    +2 cursos extras
+                  </span>
+              </div>
+            </td>
+            <td class="py-4 px-4">
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-[var(--color-brand-accent)]/15 text-[var(--color-brand-accent)]">
+                  <span class="w-1.5 h-1.5 rounded-full bg-[var(--color-brand-accent)]"></span>
+                  Activo
+                </span>
+            </td>
+            <td class="py-4 px-5 text-right">
+              <div class="inline-flex items-center justify-end gap-1.5">
+                <button type="button"
+                        class="px-2.5 py-1.5 text-xs font-medium rounded-lg border border-[var(--color-app-border)] text-[var(--color-app-text)] hover:border-[var(--color-brand-primary)] hover:text-[var(--color-brand-primary)] transition-colors">
+                  Editar
+                </button>
+                <button type="button"
+                        class="px-2.5 py-1.5 text-xs font-medium rounded-lg bg-[var(--color-brand-secondary)]/10 text-[var(--color-brand-secondary)] hover:bg-[var(--color-brand-secondary)] hover:text-white transition-colors">
+                  Apoyos
+                </button>
+                <button type="button"
+                        class="px-2.5 py-1.5 text-xs font-medium rounded-lg border border-[var(--color-app-border)] text-[var(--color-app-text-muted)] hover:text-[var(--color-app-text)] transition-colors">
+                  Duplicar
+                </button>
+              </div>
+            </td>
+          </tr>
+
+          <!-- FILA 2: POR VENCER -->
+          <tr class="hover:bg-[var(--color-app-bg)]/60 transition-colors">
+            <td class="py-4 px-5">
+              <div class="font-semibold text-[var(--color-app-text)]">
+                Acompañamiento Socioemocional y Prevención Juvenil
+              </div>
+              <div class="text-xs text-[var(--color-app-text-muted)] mt-0.5">
+                Código: <span class="font-mono font-semibold text-[var(--color-brand-secondary)]">PE-PAL-2026-02</span>
+                • 4 módulos • 96 hrs
+              </div>
+            </td>
+            <td class="py-4 px-4">
+              <div class="text-xs font-semibold text-[var(--color-app-text)]">01/03/2026 — 28/12/2026</div>
+              <div class="text-[11px] text-[var(--color-brand-primary)] font-medium mt-0.5">Vence en 26 días • 52 estudiantes</div>
+            </td>
+            <td class="py-4 px-4">
+              <div class="flex flex-wrap gap-1.5">
+                  <span class="px-2 py-0.5 rounded-md text-[11px] font-medium bg-[var(--color-brand-secondary)]/10 text-[var(--color-brand-secondary)]">
+                    Psicológico (40h)
+                  </span>
+                <span class="px-2 py-0.5 rounded-md text-[11px] font-medium bg-[var(--color-brand-primary)]/15 text-[var(--color-brand-primary)]">
+                    Trabajo Social
+                  </span>
+              </div>
+            </td>
+            <td class="py-4 px-4">
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-[var(--color-brand-primary)]/15 text-[var(--color-brand-primary)]">
+                  <span class="w-1.5 h-1.5 rounded-full bg-[var(--color-brand-primary)]"></span>
+                  Por vencer
+                </span>
+            </td>
+            <td class="py-4 px-5 text-right">
+              <div class="inline-flex items-center justify-end gap-1.5">
+                <button type="button"
+                        class="px-2.5 py-1.5 text-xs font-medium rounded-lg border border-[var(--color-app-border)] text-[var(--color-app-text)] hover:border-[var(--color-brand-primary)] hover:text-[var(--color-brand-primary)] transition-colors">
+                  Editar
+                </button>
+                <button type="button"
+                        class="px-2.5 py-1.5 text-xs font-semibold rounded-lg bg-[var(--color-brand-primary)]/15 text-[var(--color-brand-primary)] hover:bg-[var(--color-brand-primary)] hover:text-white transition-colors">
+                  Renovar
+                </button>
+              </div>
+            </td>
+          </tr>
+
+          <!-- FILA 3: VENCIDO -->
+          <tr class="bg-[var(--color-app-bg)]/30 hover:bg-[var(--color-app-bg)]/60 transition-colors">
+            <td class="py-4 px-5">
+              <div class="font-semibold text-[var(--color-app-text-muted)]">
+                Habilidades Digitales y Proyecto de Vida Juvenil
+              </div>
+              <div class="text-xs text-[var(--color-app-text-muted)] mt-0.5">
+                Código: <span class="font-mono font-semibold">PE-PAL-2025-04</span>
+                • 5 módulos • 120 hrs
+              </div>
+            </td>
+            <td class="py-4 px-4">
+              <div class="text-xs font-medium text-[var(--color-app-text-muted)]">10/02/2025 — 30/11/2025</div>
+              <div class="text-[11px] text-[var(--color-app-text-muted)] mt-0.5">Cerrado • 78 egresados</div>
+            </td>
+            <td class="py-4 px-4">
+              <div class="flex flex-wrap gap-1.5">
+                  <span class="px-2 py-0.5 rounded-md text-[11px] font-medium bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text-muted)]">
+                    Médico (12h)
+                  </span>
+                <span class="px-2 py-0.5 rounded-md text-[11px] font-medium bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text-muted)]">
+                    Curso Ofimática
+                  </span>
+              </div>
+            </td>
+            <td class="py-4 px-4">
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-[var(--color-app-text-muted)]/15 text-[var(--color-app-text-muted)]">
+                  <span class="w-1.5 h-1.5 rounded-full bg-[var(--color-app-text-muted)]"></span>
+                  Vencido
+                </span>
+            </td>
+            <td class="py-4 px-5 text-right">
+              <div class="inline-flex items-center justify-end gap-1.5">
+                <button type="button"
+                        class="px-2.5 py-1.5 text-xs font-medium rounded-lg border border-[var(--color-app-border)] text-[var(--color-app-text-muted)] hover:text-[var(--color-app-text)] transition-colors">
+                  Historial
+                </button>
+                <button type="button"
+                        class="px-2.5 py-1.5 text-xs font-semibold rounded-lg bg-[var(--color-brand-accent)]/15 text-[var(--color-brand-accent)] hover:bg-[var(--color-brand-accent)] hover:text-white transition-colors">
+                  Reactivar
+                </button>
+              </div>
+            </td>
+          </tr>
+
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- CREACIÓN / EDICIÓN DE PLAN + MÓDULOS + APOYO INTEGRAL -->
+    <div id="formulario-plan" class="grid grid-cols-1 lg:grid-cols-12 gap-6 pt-2">
+
+      <!-- DATOS GENERALES DEL PLAN (5 COLUMNAS) -->
+      <div class="lg:col-span-5 rounded-2xl bg-[var(--color-app-surface)] border border-[var(--color-app-border)] p-6">
+        <div class="flex items-center justify-between pb-4 mb-5 border-b border-[var(--color-app-border)]">
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-[var(--color-brand-primary)]">
+              Paso 1 • Datos del Plan
+            </span>
+            <h2 class="text-lg font-bold text-[var(--color-app-text)]">
+              Crear / Editar Plan de Estudio
+            </h2>
+          </div>
+          <span class="px-2.5 py-1 text-xs font-semibold rounded-lg bg-[var(--color-brand-accent)]/15 text-[var(--color-brand-accent)]">
+            Vigente
+          </span>
+        </div>
+
+        <form class="space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">Código</label>
+              <input type="text"
+                     value="PE-PAL-2027-01"
+                     class="w-full px-3 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)] font-mono" />
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">Estado</label>
+              <select class="w-full px-3 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]">
+                <option>Activo</option>
+                <option>Por vencer</option>
+                <option>Vencido</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">Nombre del Plan de Estudio</label>
+            <input type="text"
+                   placeholder="Ej. Formación Integral Escolar y Comunitaria"
+                   class="w-full px-3 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]" />
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">Inicio de Vigencia</label>
+              <input type="date"
+                     value="2027-02-01"
+                     class="w-full px-3 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]" />
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">Fin de Vigencia</label>
+              <input type="date"
+                     value="2027-11-30"
+                     class="w-full px-3 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]" />
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">Horas Académicas</label>
+              <input type="number"
+                     value="140"
+                     class="w-full px-3 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]" />
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">Versión</label>
+              <input type="text"
+                     value="1.0"
+                     class="w-full px-3 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]" />
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">Objetivo / Observación</label>
+            <textarea rows="2"
+                      placeholder="Alcance del plan, población beneficiaria y criterios de evaluación..."
+                      class="w-full px-3 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]"></textarea>
+          </div>
+
+          <div class="flex items-center justify-end gap-2.5 pt-3 border-t border-[var(--color-app-border)]">
+            <button type="button"
+                    class="px-3.5 py-2 text-xs font-medium rounded-xl border border-[var(--color-app-border)] text-[var(--color-app-text)] hover:bg-[var(--color-app-bg)]">
+              Limpiar
+            </button>
+            <button type="button"
+                    class="px-4 py-2 text-xs font-semibold rounded-xl bg-[var(--color-brand-primary)] hover:bg-[var(--color-brand-primary-hover)] text-white shadow-sm">
+              Guardar Plan
+            </button>
+          </div>
+        </form>
+      </div>
+
+      <!-- MÓDULOS + APOYO INTEGRAL DEL BENEFICIARIO (7 COLUMNAS) -->
+      <div class="lg:col-span-7 space-y-6">
+
+        <!-- BLOQUE MÓDULOS DEL PLAN -->
+        <div class="rounded-2xl bg-[var(--color-app-surface)] border border-[var(--color-app-border)] p-6">
+          <div class="flex items-center justify-between pb-3.5 mb-4 border-b border-[var(--color-app-border)]">
+            <div>
+              <span class="text-[11px] font-bold uppercase tracking-wider text-[var(--color-brand-secondary)]">
+                Paso 2 • Malla Académica
+              </span>
+              <h3 class="text-base font-bold text-[var(--color-app-text)]">
+                Módulos del Plan de Estudio
+              </h3>
+            </div>
+            <button type="button"
+                    class="px-3 py-1.5 text-xs font-semibold rounded-lg bg-[var(--color-brand-secondary)]/10 text-[var(--color-brand-secondary)] hover:bg-[var(--color-brand-secondary)] hover:text-white transition-colors">
+              + Agregar módulo
+            </button>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div class="p-3 rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] flex items-center justify-between gap-2">
+              <div>
+                <p class="text-xs font-bold text-[var(--color-app-text)]">Mód. 1: Diagnóstico y Nivelación</p>
+                <p class="text-[11px] text-[var(--color-app-text-muted)]">30 hrs • Lenguaje y Matemática</p>
+              </div>
+              <button type="button" class="text-xs font-medium text-[var(--color-brand-secondary)] hover:underline">
+                Editar
+              </button>
+            </div>
+
+            <div class="p-3 rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] flex items-center justify-between gap-2">
+              <div>
+                <p class="text-xs font-bold text-[var(--color-app-text)]">Mód. 2: Comprensión y Redacción</p>
+                <p class="text-[11px] text-[var(--color-app-text-muted)]">50 hrs • Práctica guiada</p>
+              </div>
+              <button type="button" class="text-xs font-medium text-[var(--color-brand-secondary)] hover:underline">
+                Editar
+              </button>
+            </div>
+
+            <div class="p-3 rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] flex items-center justify-between gap-2">
+              <div>
+                <p class="text-xs font-bold text-[var(--color-app-text)]">Mód. 3: Resolución de Problemas</p>
+                <p class="text-[11px] text-[var(--color-app-text-muted)]">40 hrs • Talleres aplicados</p>
+              </div>
+              <button type="button" class="text-xs font-medium text-[var(--color-brand-secondary)] hover:underline">
+                Editar
+              </button>
+            </div>
+
+            <div class="p-3 rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] flex items-center justify-between gap-2">
+              <div>
+                <p class="text-xs font-bold text-[var(--color-app-text)]">Mód. 4: Evaluación y Cierre</p>
+                <p class="text-[11px] text-[var(--color-app-text-muted)]">20 hrs • Informe de avance</p>
+              </div>
+              <button type="button" class="text-xs font-medium text-[var(--color-brand-secondary)] hover:underline">
+                Editar
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- BLOQUE APOYO INTEGRAL AL BENEFICIARIO -->
+        <div class="rounded-2xl bg-[var(--color-app-surface)] border border-[var(--color-app-border)] p-6">
+          <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 pb-3.5 mb-4 border-b border-[var(--color-app-border)]">
+            <div>
+              <span class="text-[11px] font-bold uppercase tracking-wider text-[var(--color-brand-accent)]">
+                Paso 3 • Cobertura Multidisciplinaria
+              </span>
+              <h3 class="text-base font-bold text-[var(--color-app-text)]">
+                Apoyo Integral del Beneficiario
+              </h3>
+              <p class="text-xs text-[var(--color-app-text-muted)]">
+                Define y edita los apoyos complementarios, horas dedicadas y controles incluidos en el plan.
+              </p>
+            </div>
+            <button type="button"
+                    class="px-3 py-1.5 text-xs font-semibold rounded-lg bg-[var(--color-brand-primary)] text-white hover:bg-[var(--color-brand-primary-hover)] transition-colors shrink-0">
+              + Agregar apoyo
+            </button>
+          </div>
+
+          <!-- Mini barra rápida para añadir un apoyo al plan -->
+          <div class="p-3.5 mb-4 rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] grid grid-cols-1 sm:grid-cols-12 gap-2.5 items-end">
+            <div class="sm:col-span-5">
+              <label class="block text-[11px] font-semibold text-[var(--color-app-text)] mb-1">Tipo de apoyo</label>
+              <select class="w-full px-2.5 py-1.5 text-xs rounded-lg bg-[var(--color-app-surface)] border border-[var(--color-app-border)] text-[var(--color-app-text)]">
+                <option>Apoyo psicológico</option>
+                <option>Atención médica general</option>
+                <option>Control de vacunas y salud preventiva</option>
+                <option>Cursos extras (robótica, arte, inglés, oficios)</option>
+                <option>Trabajo social y visita familiar</option>
+                <option>Apoyo nutricional / refrigerio</option>
+                <option>Odontología / salud visual</option>
+              </select>
+            </div>
+
+            <div class="sm:col-span-3">
+              <label class="block text-[11px] font-semibold text-[var(--color-app-text)] mb-1">Horas / Frecuencia</label>
+              <input type="text"
+                     placeholder="Ej. 24 hrs / mensual"
+                     class="w-full px-2.5 py-1.5 text-xs rounded-lg bg-[var(--color-app-surface)] border border-[var(--color-app-border)] text-[var(--color-app-text)]" />
+            </div>
+
+            <div class="sm:col-span-2">
+              <label class="block text-[11px] font-semibold text-[var(--color-app-text)] mb-1">Carácter</label>
+              <select class="w-full px-2.5 py-1.5 text-xs rounded-lg bg-[var(--color-app-surface)] border border-[var(--color-app-border)] text-[var(--color-app-text)]">
+                <option>Incluido</option>
+                <option>Opcional</option>
+              </select>
+            </div>
+
+            <div class="sm:col-span-2">
+              <button type="button"
+                      class="w-full py-1.5 px-2.5 text-xs font-semibold rounded-lg bg-[var(--color-brand-secondary)] text-white hover:opacity-90">
+                Añadir
+              </button>
+            </div>
+          </div>
+
+          <!-- Lista de apoyos configurados en el plan -->
+          <div class="space-y-2.5">
+
+            <!-- Apoyo 1: Psicológico -->
+            <div class="p-3.5 rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+              <div class="flex items-start gap-3">
+                <span class="mt-0.5 w-2.5 h-2.5 rounded-full bg-[var(--color-brand-secondary)] shrink-0"></span>
+                <div>
+                  <div class="flex flex-wrap items-center gap-2">
+                    <span class="text-xs font-bold text-[var(--color-app-text)]">Apoyo Psicológico</span>
+                    <span class="px-2 py-0.5 text-[10px] font-semibold rounded-full bg-[var(--color-brand-accent)]/15 text-[var(--color-brand-accent)]">
+                      Incluido
+                    </span>
+                  </div>
+                  <p class="text-[11px] text-[var(--color-app-text-muted)] mt-0.5">
+                    <strong>24 hrs dedicadas</strong> • Terapia individual, orientación emocional y seguimiento de casos
+                  </p>
+                </div>
+              </div>
+              <div class="flex items-center gap-2 self-end sm:self-center">
+                <button type="button" class="px-2.5 py-1 text-xs font-medium rounded-lg border border-[var(--color-app-border)] text-[var(--color-app-text)] hover:border-[var(--color-brand-primary)] hover:text-[var(--color-brand-primary)]">
+                  Editar
+                </button>
+                <button type="button" class="px-2.5 py-1 text-xs font-medium rounded-lg text-[var(--color-app-text-muted)] hover:text-[var(--color-brand-primary)]">
+                  Quitar
+                </button>
+              </div>
+            </div>
+
+            <!-- Apoyo 2: Médico -->
+            <div class="p-3.5 rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+              <div class="flex items-start gap-3">
+                <span class="mt-0.5 w-2.5 h-2.5 rounded-full bg-[var(--color-brand-accent)] shrink-0"></span>
+                <div>
+                  <div class="flex flex-wrap items-center gap-2">
+                    <span class="text-xs font-bold text-[var(--color-app-text)]">Atención Médica</span>
+                    <span class="px-2 py-0.5 text-[10px] font-semibold rounded-full bg-[var(--color-brand-accent)]/15 text-[var(--color-brand-accent)]">
+                      Incluido
+                    </span>
+                  </div>
+                  <p class="text-[11px] text-[var(--color-app-text-muted)] mt-0.5">
+                    <strong>16 hrs dedicadas</strong> • Chequeo médico general, control de crecimiento y derivaciones
+                  </p>
+                </div>
+              </div>
+              <div class="flex items-center gap-2 self-end sm:self-center">
+                <button type="button" class="px-2.5 py-1 text-xs font-medium rounded-lg border border-[var(--color-app-border)] text-[var(--color-app-text)] hover:border-[var(--color-brand-primary)] hover:text-[var(--color-brand-primary)]">
+                  Editar
+                </button>
+                <button type="button" class="px-2.5 py-1 text-xs font-medium rounded-lg text-[var(--color-app-text-muted)] hover:text-[var(--color-brand-primary)]">
+                  Quitar
+                </button>
+              </div>
+            </div>
+
+            <!-- Apoyo 3: Control de Vacunas -->
+            <div class="p-3.5 rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+              <div class="flex items-start gap-3">
+                <span class="mt-0.5 w-2.5 h-2.5 rounded-full bg-[var(--color-brand-accent)] shrink-0"></span>
+                <div>
+                  <div class="flex flex-wrap items-center gap-2">
+                    <span class="text-xs font-bold text-[var(--color-app-text)]">Control de Vacunaciones y Esquema Preventivo</span>
+                    <span class="px-2 py-0.5 text-[10px] font-semibold rounded-full bg-[var(--color-brand-accent)]/15 text-[var(--color-brand-accent)]">
+                      Incluido
+                    </span>
+                  </div>
+                  <p class="text-[11px] text-[var(--color-app-text-muted)] mt-0.5">
+                    <strong>Control semestral</strong> • Verificación de carnet de vacunas, campañas y alertas al tutor
+                  </p>
+                </div>
+              </div>
+              <div class="flex items-center gap-2 self-end sm:self-center">
+                <button type="button" class="px-2.5 py-1 text-xs font-medium rounded-lg border border-[var(--color-app-border)] text-[var(--color-app-text)] hover:border-[var(--color-brand-primary)] hover:text-[var(--color-brand-primary)]">
+                  Editar
+                </button>
+                <button type="button" class="px-2.5 py-1 text-xs font-medium rounded-lg text-[var(--color-app-text-muted)] hover:text-[var(--color-brand-primary)]">
+                  Quitar
+                </button>
+              </div>
+            </div>
+
+            <!-- Apoyo 4: Cursos Extras -->
+            <div class="p-3.5 rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+              <div class="flex items-start gap-3">
+                <span class="mt-0.5 w-2.5 h-2.5 rounded-full bg-[var(--color-brand-primary)] shrink-0"></span>
+                <div>
+                  <div class="flex flex-wrap items-center gap-2">
+                    <span class="text-xs font-bold text-[var(--color-app-text)]">Cursos Extras (Talleres Complementarios)</span>
+                    <span class="px-2 py-0.5 text-[10px] font-semibold rounded-full bg-[var(--color-brand-secondary)]/15 text-[var(--color-brand-secondary)]">
+                      Opcional / Electivo
+                    </span>
+                  </div>
+                  <p class="text-[11px] text-[var(--color-app-text-muted)] mt-0.5">
+                    <strong>36 hrs dedicadas</strong> • Oratoria, informática básica, arte, música o deportes
+                  </p>
+                </div>
+              </div>
+              <div class="flex items-center gap-2 self-end sm:self-center">
+                <button type="button" class="px-2.5 py-1 text-xs font-medium rounded-lg border border-[var(--color-app-border)] text-[var(--color-app-text)] hover:border-[var(--color-brand-primary)] hover:text-[var(--color-brand-primary)]">
+                  Editar
+                </button>
+                <button type="button" class="px-2.5 py-1 text-xs font-medium rounded-lg text-[var(--color-app-text-muted)] hover:text-[var(--color-brand-primary)]">
+                  Quitar
+                </button>
+              </div>
+            </div>
+
+            <!-- Apoyo 5: Trabajo Social / Visita Familiar (útil para Palliri) -->
+            <div class="p-3.5 rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+              <div class="flex items-start gap-3">
+                <span class="mt-0.5 w-2.5 h-2.5 rounded-full bg-[var(--color-brand-primary)] shrink-0"></span>
+                <div>
+                  <div class="flex flex-wrap items-center gap-2">
+                    <span class="text-xs font-bold text-[var(--color-app-text)]">Trabajo Social y Acompañamiento Familiar</span>
+                    <span class="px-2 py-0.5 text-[10px] font-semibold rounded-full bg-[var(--color-brand-accent)]/15 text-[var(--color-brand-accent)]">
+                      Incluido
+                    </span>
+                  </div>
+                  <p class="text-[11px] text-[var(--color-app-text-muted)] mt-0.5">
+                    <strong>12 hrs dedicadas</strong> • Entrevistas con tutores, visitas domiciliarias y gestión de casos
+                  </p>
+                </div>
+              </div>
+              <div class="flex items-center gap-2 self-end sm:self-center">
+                <button type="button" class="px-2.5 py-1 text-xs font-medium rounded-lg border border-[var(--color-app-border)] text-[var(--color-app-text)] hover:border-[var(--color-brand-primary)] hover:text-[var(--color-brand-primary)]">
+                  Editar
+                </button>
+                <button type="button" class="px-2.5 py-1 text-xs font-medium rounded-lg text-[var(--color-app-text-muted)] hover:text-[var(--color-brand-primary)]">
+                  Quitar
+                </button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</div>

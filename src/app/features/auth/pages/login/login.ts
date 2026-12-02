@@ -55,6 +55,7 @@ export class Login {
   }
 
   ingresarSistema() {
-    this.router.navigate(['/admin']);
+    //this.router.navigate(['/admin']);
+    this.router.navigate(['/academica']);
   }
 }

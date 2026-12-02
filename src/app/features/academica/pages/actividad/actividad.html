@@ -1,0 +1,650 @@
+<div class="min-h-screen bg-[var(--color-app-bg)] text-[var(--color-app-text)] p-4 sm:p-6 lg:p-8">
+
+  <div class="max-w-7xl mx-auto space-y-6">
+
+    <!-- ENCABEZADO DE PÁGINA -->
+    <div class="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
+      <div>
+        <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[var(--color-brand-secondary)] mb-1">
+          <span>Fundación Palliri</span>
+          <span>•</span>
+          <span>Actividades Extracurriculares y de Expansión</span>
+        </div>
+        <h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-[var(--color-app-text)]">
+          Actividades de Campo y Expansión
+        </h1>
+        <p class="text-sm text-[var(--color-app-text-muted)] mt-1">
+          Programación de viajes, campamentos y acciones en calle, vigencias de ejecución, asignación de equipo y constancias fotográficas.
+        </p>
+      </div>
+
+      <!-- ACCIONES PRINCIPALES -->
+      <div class="flex flex-wrap items-center gap-3">
+        <button type="button"
+                class="inline-flex items-center gap-2 px-4 py-2.5 text-sm font-medium rounded-xl border border-[var(--color-app-border)] bg-[var(--color-app-surface)] text-[var(--color-app-text)] hover:bg-[var(--color-app-bg)] transition-colors">
+          <svg class="w-4 h-4 text-[var(--color-app-text-muted)]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+          </svg>
+          <span>Cronograma mensual</span>
+        </button>
+
+        <a href="#constancia-actividad"
+           class="inline-flex items-center gap-2 px-4 py-2.5 text-sm font-semibold rounded-xl bg-[var(--color-brand-secondary)] text-white hover:opacity-95 shadow-sm transition-colors">
+          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z" />
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M15 13a3 3 0 11-6 0 3 3 0 016 0z" />
+          </svg>
+          <span>Cargar constancias</span>
+        </a>
+
+        <a href="#alta-actividad"
+           class="inline-flex items-center gap-2 px-4 py-2.5 text-sm font-semibold rounded-xl bg-[var(--color-brand-primary)] hover:bg-[var(--color-brand-primary-hover)] text-white shadow-sm transition-colors">
+          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4" />
+          </svg>
+          <span>Nueva actividad</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- TARJETAS DE INDICADORES (KPIs) -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+      <div class="p-5 rounded-2xl bg-[var(--color-app-surface)] border border-[var(--color-app-border)]">
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-bold uppercase tracking-wider text-[var(--color-app-text-muted)]">
+            Programadas / Vigentes
+          </span>
+          <span class="w-3 h-3 rounded-full bg-[var(--color-brand-secondary)]"></span>
+        </div>
+        <p class="text-3xl font-bold mt-2 text-[var(--color-app-text)]">5</p>
+        <p class="text-xs text-[var(--color-brand-secondary)] font-medium mt-1">
+          Viajes, campamentos y salidas en calle
+        </p>
+      </div>
+
+      <div class="p-5 rounded-2xl bg-[var(--color-app-surface)] border border-[var(--color-app-border)]">
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-bold uppercase tracking-wider text-[var(--color-app-text-muted)]">
+            Realizadas con Fotos
+          </span>
+          <span class="w-3 h-3 rounded-full bg-[var(--color-brand-accent)]"></span>
+        </div>
+        <p class="text-3xl font-bold mt-2 text-[var(--color-app-text)]">9</p>
+        <p class="text-xs text-[var(--color-brand-accent)] font-medium mt-1">
+          Con constancia fotográfica verificada
+        </p>
+      </div>
+
+      <div class="p-5 rounded-2xl bg-[var(--color-app-surface)] border border-[var(--color-app-border)]">
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-bold uppercase tracking-wider text-[var(--color-app-text-muted)]">
+            Vencidas / Sin Cierre
+          </span>
+          <span class="w-3 h-3 rounded-full bg-[var(--color-brand-primary)]"></span>
+        </div>
+        <p class="text-3xl font-bold mt-2 text-[var(--color-app-text)]">2</p>
+        <p class="text-xs text-[var(--color-brand-primary)] font-medium mt-1">
+          Plazo vencido • Falta subir fotos/acta
+        </p>
+      </div>
+
+      <div class="p-5 rounded-2xl bg-[var(--color-app-surface)] border border-[var(--color-app-border)]">
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-bold uppercase tracking-wider text-[var(--color-app-text-muted)]">
+            Cobertura Convocada
+          </span>
+          <svg class="w-4 h-4 text-[var(--color-brand-accent)]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z" />
+          </svg>
+        </div>
+        <p class="text-3xl font-bold mt-2 text-[var(--color-app-text)]">142</p>
+        <p class="text-xs text-[var(--color-app-text-muted)] mt-1">
+          Estudiantes y 18 profesionales asignados
+        </p>
+      </div>
+    </div>
+
+    <!-- BARRA DE FILTROS Y BÚSQUEDA -->
+    <div class="p-4 rounded-2xl bg-[var(--color-app-surface)] border border-[var(--color-app-border)]">
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+
+        <!-- Pestañas de estado temporal -->
+        <div class="flex flex-wrap items-center gap-1.5 bg-[var(--color-app-bg)] p-1.5 rounded-xl border border-[var(--color-app-border)]">
+          <button type="button"
+                  class="px-3.5 py-1.5 text-xs font-semibold rounded-lg bg-[var(--color-brand-secondary)] text-white">
+            Todas (16)
+          </button>
+          <button type="button"
+                  class="px-3.5 py-1.5 text-xs font-medium rounded-lg text-[var(--color-app-text-muted)] hover:text-[var(--color-app-text)]">
+            Programadas (5)
+          </button>
+          <button type="button"
+                  class="px-3.5 py-1.5 text-xs font-medium rounded-lg text-[var(--color-app-text-muted)] hover:text-[var(--color-app-text)]">
+            Realizadas / Con fotos (9)
+          </button>
+          <button type="button"
+                  class="px-3.5 py-1.5 text-xs font-medium rounded-lg text-[var(--color-app-text-muted)] hover:text-[var(--color-app-text)]">
+            Vencidas (2)
+          </button>
+        </div>
+
+        <!-- Tipo de actividad y buscador -->
+        <div class="flex flex-col sm:flex-row gap-3">
+          <select class="px-3.5 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)] focus:outline-none focus:border-[var(--color-brand-primary)]">
+            <option>Todos los tipos</option>
+            <option>Viaje de expansión</option>
+            <option>Campamento formativo</option>
+            <option>Actividad en calle / Comunitaria</option>
+            <option>Visita cultural / Taller de campo</option>
+          </select>
+
+          <div class="relative min-w-[240px]">
+            <input type="text"
+                   placeholder="Buscar actividad, zona o responsable..."
+                   class="w-full pl-9 pr-3 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)] placeholder-[var(--color-app-text-muted)] focus:outline-none focus:border-[var(--color-brand-primary)]" />
+            <svg class="w-4 h-4 text-[var(--color-app-text-muted)] absolute left-3 top-2.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+            </svg>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- LISTA DE ACTIVIDADES (TARJETAS DETALLADAS) -->
+    <div class="space-y-4">
+
+      <!-- ACTIVIDAD 1: PROGRAMADA / VIGENTE (CAMPAMENTO / EXPANSIÓN) -->
+      <div class="rounded-2xl bg-[var(--color-app-surface)] border border-[var(--color-app-border)] p-5 hover:border-[var(--color-brand-secondary)]/60 transition-colors">
+        <div class="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-4">
+
+          <div class="space-y-2.5 flex-1">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="px-2.5 py-0.5 rounded-md text-xs font-bold bg-[var(--color-brand-secondary)]/15 text-[var(--color-brand-secondary)]">
+                Campamento
+              </span>
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-semibold bg-[var(--color-brand-accent)]/15 text-[var(--color-brand-accent)]">
+                <span class="w-1.5 h-1.5 rounded-full bg-[var(--color-brand-accent)]"></span>
+                Programada • Vigente
+              </span>
+              <span class="text-xs font-mono text-[var(--color-app-text-muted)]">ACT-2026-14</span>
+            </div>
+
+            <div>
+              <h3 class="text-lg font-bold text-[var(--color-app-text)]">
+                Campamento de Integración, Liderazgo y Vida al Aire Libre — Lago Titicaca
+              </h3>
+              <p class="text-xs text-[var(--color-app-text-muted)] mt-0.5">
+                Salida de expansión de 2 días para fortalecer convivencia, autonomía, primeros auxilios y vínculo grupal.
+              </p>
+            </div>
+
+            <!-- Día de ejecución y vencimiento -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-1">
+              <div class="p-3 rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)]">
+                <span class="block text-[10px] font-bold uppercase tracking-wider text-[var(--color-app-text-muted)]">
+                  Ejecución Programada
+                </span>
+                <span class="text-xs font-bold text-[var(--color-app-text)]">12/12/2026 • 07:30 hrs</span>
+                <span class="block text-[11px] text-[var(--color-brand-secondary)]">Duración: 48 hrs (2 días)</span>
+              </div>
+
+              <div class="p-3 rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)]">
+                <span class="block text-[10px] font-bold uppercase tracking-wider text-[var(--color-app-text-muted)]">
+                  Vencimiento / Límite Cierre
+                </span>
+                <span class="text-xs font-bold text-[var(--color-brand-primary)]">15/12/2026 • 18:00 hrs</span>
+                <span class="block text-[11px] text-[var(--color-app-text-muted)]">Incluye límite para subir fotos</span>
+              </div>
+
+              <div class="p-3 rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)]">
+                <span class="block text-[10px] font-bold uppercase tracking-wider text-[var(--color-app-text-muted)]">
+                  Ubicación / Punto de Partida
+                </span>
+                <span class="text-xs font-bold text-[var(--color-app-text)]">Centro El Alto → Huarina</span>
+                <span class="block text-[11px] text-[var(--color-app-text-muted)]">Transporte institucional habilitado</span>
+              </div>
+            </div>
+
+            <!-- Profesionales y Estudiantes asignados -->
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-2 text-xs">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="font-semibold text-[var(--color-app-text)]">Profesionales (3):</span>
+                <span class="px-2.5 py-1 rounded-lg bg-[var(--color-brand-secondary)]/10 text-[var(--color-brand-secondary)] font-medium">
+                  Lic. Ana Martínez (Psicología)
+                </span>
+                <span class="px-2.5 py-1 rounded-lg bg-[var(--color-brand-secondary)]/10 text-[var(--color-brand-secondary)] font-medium">
+                  Lic. Marco Quispe (Educación)
+                </span>
+                <span class="px-2.5 py-1 rounded-lg bg-[var(--color-brand-secondary)]/10 text-[var(--color-brand-secondary)] font-medium">
+                  Dr. Luis Mamani (Salud)
+                </span>
+              </div>
+
+              <div class="flex items-center gap-2">
+                <span class="font-semibold text-[var(--color-app-text)]">Estudiantes asignados:</span>
+                <span class="px-2.5 py-1 rounded-full font-bold bg-[var(--color-brand-accent)]/15 text-[var(--color-brand-accent)]">
+                  28 / 30 cupos
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Acciones laterales -->
+          <div class="flex lg:flex-col items-stretch lg:items-end justify-between gap-2 pt-3 lg:pt-0 border-t lg:border-t-0 lg:border-l border-[var(--color-app-border)] lg:pl-4 shrink-0">
+            <button type="button"
+                    class="px-3.5 py-2 text-xs font-semibold rounded-xl bg-[var(--color-brand-secondary)] text-white hover:opacity-95">
+              Asignar equipo / alumnos
+            </button>
+            <button type="button"
+                    class="px-3.5 py-2 text-xs font-medium rounded-xl border border-[var(--color-app-border)] text-[var(--color-app-text)] hover:border-[var(--color-brand-primary)] hover:text-[var(--color-brand-primary)]">
+              Editar vigencia
+            </button>
+            <button type="button"
+                    class="px-3.5 py-2 text-xs font-medium rounded-xl border border-[var(--color-app-border)] text-[var(--color-app-text-muted)] hover:text-[var(--color-app-text)]">
+              Lista de asistencia
+            </button>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ACTIVIDAD 2: YA PASÓ / REALIZADA CON FOTOGRAFÍAS DE CONSTANCIA -->
+      <div class="rounded-2xl bg-[var(--color-app-surface)] border border-[var(--color-app-border)] p-5">
+        <div class="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-4">
+
+          <div class="space-y-3 flex-1">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="px-2.5 py-0.5 rounded-md text-xs font-bold bg-[var(--color-brand-primary)]/15 text-[var(--color-brand-primary)]">
+                Actividad en Calle
+              </span>
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-semibold bg-[var(--color-brand-accent)]/15 text-[var(--color-brand-accent)]">
+                Realizada • Constancia verificada
+              </span>
+              <span class="text-xs font-mono text-[var(--color-app-text-muted)]">ACT-2026-11</span>
+            </div>
+
+            <div>
+              <h3 class="text-lg font-bold text-[var(--color-app-text)]">
+                Jornada Comunitaria y Expresión Artística en Calle — Ceja / Plaza Juana Azurduy
+              </h3>
+              <p class="text-xs text-[var(--color-app-text-muted)] mt-0.5">
+                Ejecutada el 24/11/2026 (09:00 a 14:00 hrs) • Vencimiento de reporte: 26/11/2026 • Asistieron 34 de 36 estudiantes.
+              </p>
+            </div>
+
+            <!-- Profesionales y Estudiantes participantes -->
+            <div class="flex flex-wrap items-center gap-2 text-xs">
+              <span class="font-semibold text-[var(--color-app-text)]">Equipo a cargo:</span>
+              <span class="px-2 py-0.5 rounded-md bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]">
+                Lic. Ana Martínez
+              </span>
+              <span class="px-2 py-0.5 rounded-md bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]">
+                Trab. Soc. Carla Flores
+              </span>
+              <span class="text-[var(--color-app-text-muted)]">• 34 estudiantes participaron</span>
+            </div>
+
+            <!-- CONSTANCIAS FOTOGRÁFICAS DE REALIZACIÓN -->
+            <div class="p-3.5 rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)]">
+              <div class="flex items-center justify-between mb-2.5">
+                <span class="text-xs font-bold text-[var(--color-app-text)]">
+                  Fotografías de Constancia (4 evidencias adjuntas)
+                </span>
+                <span class="text-[11px] font-semibold text-[var(--color-brand-accent)]">
+                  Validado por Coordinación
+                </span>
+              </div>
+
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+                <div class="h-20 rounded-lg bg-[var(--color-brand-secondary)]/15 border border-[var(--color-app-border)] flex flex-col items-center justify-center p-2 text-center">
+                  <svg class="w-5 h-5 text-[var(--color-brand-secondary)] mb-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                          d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                  </svg>
+                  <span class="text-[10px] font-semibold text-[var(--color-app-text)] truncate w-full">dinamica_calle_01.jpg</span>
+                </div>
+
+                <div class="h-20 rounded-lg bg-[var(--color-brand-accent)]/15 border border-[var(--color-app-border)] flex flex-col items-center justify-center p-2 text-center">
+                  <svg class="w-5 h-5 text-[var(--color-brand-accent)] mb-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                          d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                  </svg>
+                  <span class="text-[10px] font-semibold text-[var(--color-app-text)] truncate w-full">mural_juventud_02.jpg</span>
+                </div>
+
+                <div class="h-20 rounded-lg bg-[var(--color-brand-primary)]/15 border border-[var(--color-app-border)] flex flex-col items-center justify-center p-2 text-center">
+                  <svg class="w-5 h-5 text-[var(--color-brand-primary)] mb-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                          d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                  </svg>
+                  <span class="text-[10px] font-semibold text-[var(--color-app-text)] truncate w-full">grupo_estudiantes_03.jpg</span>
+                </div>
+
+                <div class="h-20 rounded-lg bg-[var(--color-app-surface)] border border-dashed border-[var(--color-app-border)] flex flex-col items-center justify-center p-2 text-center">
+                  <span class="text-xs font-bold text-[var(--color-brand-secondary)]">+ Agregar foto</span>
+                  <span class="text-[10px] text-[var(--color-app-text-muted)]">Constancia extra</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex lg:flex-col items-stretch lg:items-end justify-between gap-2 pt-3 lg:pt-0 border-t lg:border-t-0 lg:border-l border-[var(--color-app-border)] lg:pl-4 shrink-0">
+            <button type="button"
+                    class="px-3.5 py-2 text-xs font-semibold rounded-xl border border-[var(--color-app-border)] text-[var(--color-app-text)] hover:border-[var(--color-brand-primary)] hover:text-[var(--color-brand-primary)]">
+              Ver informe completo
+            </button>
+            <a href="#constancia-actividad"
+               class="px-3.5 py-2 text-xs font-medium rounded-xl bg-[var(--color-brand-secondary)]/10 text-[var(--color-brand-secondary)] hover:bg-[var(--color-brand-secondary)] hover:text-white text-center">
+              Añadir más fotos
+            </a>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ACTIVIDAD 3: YA PASÓ / VENCIDA SIN CONSTANCIA COMPLETA -->
+      <div class="rounded-2xl bg-[var(--color-app-surface)] border border-[var(--color-brand-primary)]/50 p-5">
+        <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+
+          <div class="space-y-1.5 flex-1">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="px-2.5 py-0.5 rounded-md text-xs font-bold bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]">
+                Viaje de Expansión
+              </span>
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-semibold bg-[var(--color-brand-primary)]/15 text-[var(--color-brand-primary)]">
+                Fecha vencida • Constancia pendiente
+              </span>
+              <span class="text-xs font-mono text-[var(--color-app-text-muted)]">ACT-2026-12</span>
+            </div>
+
+            <h3 class="text-base font-bold text-[var(--color-app-text)]">
+              Visita Educativa y Recorrido Histórico — Valle de las Ánimas / Mallasa
+            </h3>
+            <p class="text-xs text-[var(--color-app-text-muted)]">
+              Ejecutada el 29/11/2026 • Vencimiento de cierre: 01/12/2026 • 22 estudiantes y 2 profesionales asignados • <strong>0 fotos cargadas</strong>.
+            </p>
+          </div>
+
+          <div class="flex items-center gap-2 shrink-0">
+            <a href="#constancia-actividad"
+               class="px-4 py-2 text-xs font-semibold rounded-xl bg-[var(--color-brand-primary)] hover:bg-[var(--color-brand-primary-hover)] text-white shadow-sm">
+              Subir constancia y fotos
+            </a>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+
+    <!-- PANELES OPERATIVOS: ALTA DE ACTIVIDAD + ASIGNACIÓN Y CONSTANCIA FOTOGRÁFICA -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 pt-2">
+
+      <!-- COLUMNA IZQUIERDA (7 COLS): DAR DE ALTA ACTIVIDAD + ASIGNAR PROFESIONALES Y ESTUDIANTES -->
+      <div id="alta-actividad" class="lg:col-span-7 rounded-2xl bg-[var(--color-app-surface)] border border-[var(--color-app-border)] p-6">
+        <div class="flex items-center justify-between pb-4 mb-5 border-b border-[var(--color-app-border)]">
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-[var(--color-brand-primary)]">
+              Programación y Convocatoria
+            </span>
+            <h2 class="text-lg font-bold text-[var(--color-app-text)]">
+              Dar de Alta Actividad Extracurricular
+            </h2>
+            <p class="text-xs text-[var(--color-app-text-muted)]">
+              Define día de ejecución, vencimiento, lugar, profesionales responsables y estudiantes convocados.
+            </p>
+          </div>
+          <span class="px-2.5 py-1 text-xs font-mono font-semibold rounded-lg bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-brand-secondary)]">
+            ACT-2026-15
+          </span>
+        </div>
+
+        <form class="space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5">
+            <div>
+              <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">Tipo de Actividad</label>
+              <select class="w-full px-3 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]">
+                <option>Viaje de expansión</option>
+                <option>Campamento</option>
+                <option>Actividad en calle</option>
+                <option>Feria / Acción comunitaria</option>
+                <option>Taller recreativo / deportivo</option>
+              </select>
+            </div>
+
+            <div class="sm:col-span-2">
+              <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">Nombre de la Actividad</label>
+              <input type="text"
+                     placeholder="Ej. Caminata y Taller Ambiental en Achocalla"
+                     class="w-full px-3.5 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]" />
+            </div>
+          </div>
+
+          <!-- Día de ejecución, duración y fecha/hora de vencimiento -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5">
+            <div>
+              <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">Día y Hora de Ejecución</label>
+              <input type="datetime-local"
+                     value="2026-12-19T08:00"
+                     class="w-full px-3 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]" />
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">Fecha y Hora de Vencimiento</label>
+              <input type="datetime-local"
+                     value="2026-12-21T18:00"
+                     class="w-full px-3 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]" />
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">Cupo Máximo Alumnos</label>
+              <input type="number"
+                     value="35"
+                     class="w-full px-3 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]" />
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+            <div>
+              <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">Lugar / Zona / Ruta</label>
+              <input type="text"
+                     placeholder="Ej. Salida desde Centro El Alto hacia Achocalla"
+                     class="w-full px-3.5 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]" />
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">Centro Organizador</label>
+              <select class="w-full px-3.5 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]">
+                <option>Centro El Alto (Sede Central)</option>
+                <option>Centro Distrital Río Seco</option>
+                <option>Centro Comunitario Senkata</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Asignación de Profesionales -->
+          <div class="p-3.5 rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] space-y-2.5">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold text-[var(--color-app-text)]">Asignar Profesionales Responsables</span>
+              <span class="text-[11px] text-[var(--color-brand-secondary)] font-semibold">2 seleccionados</span>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
+              <label class="flex items-center justify-between p-2 rounded-lg bg-[var(--color-app-surface)] border border-[var(--color-app-border)]">
+                <span class="inline-flex items-center gap-2 text-[var(--color-app-text)]">
+                  <input type="checkbox" checked class="accent-[var(--color-brand-primary)]" />
+                  <span>Lic. Ana Martínez</span>
+                </span>
+                <span class="text-[10px] text-[var(--color-app-text-muted)]">Psicología</span>
+              </label>
+
+              <label class="flex items-center justify-between p-2 rounded-lg bg-[var(--color-app-surface)] border border-[var(--color-app-border)]">
+                <span class="inline-flex items-center gap-2 text-[var(--color-app-text)]">
+                  <input type="checkbox" checked class="accent-[var(--color-brand-primary)]" />
+                  <span>Lic. Marco Quispe</span>
+                </span>
+                <span class="text-[10px] text-[var(--color-app-text-muted)]">Educación</span>
+              </label>
+
+              <label class="flex items-center justify-between p-2 rounded-lg bg-[var(--color-app-surface)] border border-[var(--color-app-border)]">
+                <span class="inline-flex items-center gap-2 text-[var(--color-app-text)]">
+                  <input type="checkbox" class="accent-[var(--color-brand-primary)]" />
+                  <span>Trab. Soc. Carla Flores</span>
+                </span>
+                <span class="text-[10px] text-[var(--color-app-text-muted)]">Trabajo Social</span>
+              </label>
+
+              <label class="flex items-center justify-between p-2 rounded-lg bg-[var(--color-app-surface)] border border-[var(--color-app-border)]">
+                <span class="inline-flex items-center gap-2 text-[var(--color-app-text)]">
+                  <input type="checkbox" class="accent-[var(--color-brand-primary)]" />
+                  <span>Dr. Luis Mamani</span>
+                </span>
+                <span class="text-[10px] text-[var(--color-app-text-muted)]">Salud / Botiquín</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Asignación de Estudiantes -->
+          <div class="p-3.5 rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] space-y-2.5">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="text-xs font-bold text-[var(--color-app-text)]">Asignar Estudiantes Participantes</span>
+              <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-[var(--color-brand-accent)]/15 text-[var(--color-brand-accent)]">
+                3 estudiantes marcados
+              </span>
+            </div>
+
+            <div class="space-y-1.5 text-xs">
+              <label class="flex items-center justify-between p-2 rounded-lg bg-[var(--color-app-surface)] border border-[var(--color-app-border)]">
+                <span class="inline-flex items-center gap-2 text-[var(--color-app-text)] font-medium">
+                  <input type="checkbox" checked class="accent-[var(--color-brand-primary)]" />
+                  <span>Camila Mamani Quispe (EST-1042)</span>
+                </span>
+                <span class="text-[10px] text-[var(--color-brand-accent)] font-semibold">Permiso firmado</span>
+              </label>
+
+              <label class="flex items-center justify-between p-2 rounded-lg bg-[var(--color-app-surface)] border border-[var(--color-app-border)]">
+                <span class="inline-flex items-center gap-2 text-[var(--color-app-text)] font-medium">
+                  <input type="checkbox" checked class="accent-[var(--color-brand-primary)]" />
+                  <span>Jhonatan Condori Apaza (EST-1089)</span>
+                </span>
+                <span class="text-[10px] text-[var(--color-brand-accent)] font-semibold">Permiso firmado</span>
+              </label>
+
+              <label class="flex items-center justify-between p-2 rounded-lg bg-[var(--color-app-surface)] border border-[var(--color-app-border)]">
+                <span class="inline-flex items-center gap-2 text-[var(--color-app-text)] font-medium">
+                  <input type="checkbox" checked class="accent-[var(--color-brand-primary)]" />
+                  <span>Valeria Limachi Huanca (EST-1124)</span>
+                </span>
+                <span class="text-[10px] text-[var(--color-brand-primary)] font-semibold">Pendiente permiso</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-end gap-3 pt-2 border-t border-[var(--color-app-border)]">
+            <button type="button"
+                    class="px-4 py-2 text-xs font-medium rounded-xl border border-[var(--color-app-border)] text-[var(--color-app-text)] hover:bg-[var(--color-app-bg)]">
+              Limpiar
+            </button>
+            <button type="button"
+                    class="px-5 py-2 text-xs font-semibold rounded-xl bg-[var(--color-brand-primary)] hover:bg-[var(--color-brand-primary-hover)] text-white shadow-sm">
+              Crear Actividad y Asignar
+            </button>
+          </div>
+        </form>
+      </div>
+
+      <!-- COLUMNA DERECHA (5 COLS): CONSTANCIA DE ACTIVIDAD REALIZADA (FOTOS Y CIERRE) -->
+      <div id="constancia-actividad" class="lg:col-span-5 rounded-2xl bg-[var(--color-app-surface)] border border-[var(--color-app-border)] p-6 flex flex-col justify-between">
+        <div>
+          <div class="pb-4 mb-5 border-b border-[var(--color-app-border)]">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-[var(--color-brand-accent)]">
+              Actividad Ya Realizada • Evidencia
+            </span>
+            <h2 class="text-lg font-bold text-[var(--color-app-text)]">
+              Constancia y Fotografías de Realización
+            </h2>
+            <p class="text-xs text-[var(--color-app-text-muted)]">
+              Para actividades que ya pasaron, adjunta fotografías como constancia de realización, asistencia efectiva y resumen.
+            </p>
+          </div>
+
+          <form class="space-y-4">
+            <div>
+              <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">Actividad Realizada / Vencida</label>
+              <select class="w-full px-3.5 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]">
+                <option>ACT-2026-12 • Visita Valle de las Ánimas (29/11/2026)</option>
+                <option>ACT-2026-11 • Jornada en Calle Ceja (24/11/2026)</option>
+                <option>ACT-2026-10 • Salida de Campo Río Seco (15/11/2026)</option>
+              </select>
+            </div>
+
+            <div class="grid grid-cols-2 gap-3">
+              <div>
+                <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">Asistencia Real</label>
+                <input type="text"
+                       value="22 / 22 estudiantes"
+                       class="w-full px-3 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]" />
+              </div>
+
+              <div>
+                <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">Estado de Cierre</label>
+                <select class="w-full px-3 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]">
+                  <option>Realizada (Con constancia)</option>
+                  <option>Reprogramada por clima/vigencia</option>
+                  <option>Suspendida</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Zona de carga de fotografías de constancia -->
+            <div>
+              <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1.5">
+                Fotografías de Constancia de Realización
+              </label>
+              <div class="p-5 rounded-xl border-2 border-dashed border-[var(--color-app-border)] bg-[var(--color-app-bg)] text-center space-y-1.5">
+                <svg class="w-7 h-7 mx-auto text-[var(--color-brand-secondary)]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                </svg>
+                <p class="text-xs font-semibold text-[var(--color-app-text)]">
+                  Seleccionar o arrastrar fotografías de respaldo
+                </p>
+                <p class="text-[11px] text-[var(--color-app-text-muted)]">
+                  JPG, PNG o WEBP • Evidencia de actividad en campo, viaje o calle
+                </p>
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">Acta / Observaciones de Realización</label>
+              <textarea rows="2"
+                        placeholder="Describe cómo se desarrolló la actividad, incidentes, logros o pendientes de seguimiento..."
+                        class="w-full px-3.5 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]"></textarea>
+            </div>
+
+            <button type="button"
+                    class="w-full py-2.5 px-4 text-xs font-semibold rounded-xl bg-[var(--color-brand-accent)] text-white hover:opacity-95 shadow-sm transition-colors">
+              Guardar Constancia Fotográfica y Cerrar Actividad
+            </button>
+          </form>
+        </div>
+
+        <div class="mt-5 p-3.5 rounded-xl bg-[var(--color-brand-secondary)]/10 border border-[var(--color-brand-secondary)]/20">
+          <p class="text-xs font-semibold text-[var(--color-brand-secondary)]">
+            Respaldo Institucional para Dirección y Donantes
+          </p>
+          <p class="text-[11px] text-[var(--color-app-text-muted)] mt-1 leading-relaxed">
+            Las fotografías y la asistencia real quedan asociadas a cada estudiante participante para respaldar su historial de expansión y participación en la fundación.
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</div>

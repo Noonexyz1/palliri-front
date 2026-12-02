@@ -1,0 +1,634 @@
+<div class="min-h-screen bg-[var(--color-app-bg)] text-[var(--color-app-text)] p-4 sm:p-6 lg:p-8">
+
+  <div class="max-w-7xl mx-auto space-y-6">
+
+    <!-- ENCABEZADO DE PÁGINA -->
+    <div class="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
+      <div>
+        <div
+          class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[var(--color-brand-secondary)] mb-1">
+          <span>Fundación Palliri</span>
+          <span>•</span>
+          <span>Gestión de Beneficiarios</span>
+        </div>
+        <h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-[var(--color-app-text)]">
+          Estudiantes y Beneficiarios
+        </h1>
+        <p class="text-sm text-[var(--color-app-text-muted)] mt-1">
+          Registro de altas, asignación de planes de estudio, distribución por centros y seguimiento de cobertura
+          integral.
+        </p>
+      </div>
+
+      <!-- ACCIONES PRINCIPALES -->
+      <div class="flex flex-wrap items-center gap-3">
+        <button type="button"
+                class="inline-flex items-center gap-2 px-4 py-2.5 text-sm font-medium rounded-xl border border-[var(--color-app-border)] bg-[var(--color-app-surface)] text-[var(--color-app-text)] hover:bg-[var(--color-app-bg)] transition-colors">
+          <svg class="w-4 h-4 text-[var(--color-app-text-muted)]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+          </svg>
+          <span>Nómina por centro</span>
+        </button>
+
+        <a href="#asignacion-rapida"
+           class="inline-flex items-center gap-2 px-4 py-2.5 text-sm font-semibold rounded-xl bg-[var(--color-brand-secondary)] text-white hover:opacity-95 shadow-sm transition-colors">
+          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4" />
+          </svg>
+          <span>Asignar Plan / Centro</span>
+        </a>
+
+        <a href="#alta-estudiante"
+           class="inline-flex items-center gap-2 px-4 py-2.5 text-sm font-semibold rounded-xl bg-[var(--color-brand-primary)] hover:bg-[var(--color-brand-primary-hover)] text-white shadow-sm transition-colors">
+          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M18 9v3m0 0v3m0-3h3m-3 0h-3m-2-5a4 4 0 11-8 0 4 4 0 018 0zM3 20a6 6 0 0112 0v1H3v-1z" />
+          </svg>
+          <span>Dar de alta estudiante</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- TARJETAS DE INDICADORES (KPIs) -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+      <div class="p-5 rounded-2xl bg-[var(--color-app-surface)] border border-[var(--color-app-border)]">
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-bold uppercase tracking-wider text-[var(--color-app-text-muted)]">
+            Estudiantes Activos
+          </span>
+          <span class="w-3 h-3 rounded-full bg-[var(--color-brand-accent)]"></span>
+        </div>
+        <p class="text-3xl font-bold mt-2 text-[var(--color-app-text)]">186</p>
+        <p class="text-xs text-[var(--color-brand-accent)] font-medium mt-1">
+          Con matrícula vigente en gestión 2026
+        </p>
+      </div>
+
+      <div class="p-5 rounded-2xl bg-[var(--color-app-surface)] border border-[var(--color-app-border)]">
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-bold uppercase tracking-wider text-[var(--color-app-text-muted)]">
+            Distribución por Centros
+          </span>
+          <span class="w-3 h-3 rounded-full bg-[var(--color-brand-secondary)]"></span>
+        </div>
+        <p class="text-3xl font-bold mt-2 text-[var(--color-app-text)]">3 Centros</p>
+        <p class="text-xs text-[var(--color-brand-secondary)] font-medium mt-1">
+          El Alto Central (112) • Río Seco (46) • Senkata (28)
+        </p>
+      </div>
+
+      <div class="p-5 rounded-2xl bg-[var(--color-app-surface)] border border-[var(--color-app-border)]">
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-bold uppercase tracking-wider text-[var(--color-app-text-muted)]">
+            Sin Plan Asignado
+          </span>
+          <span class="w-3 h-3 rounded-full bg-[var(--color-brand-primary)]"></span>
+        </div>
+        <p class="text-3xl font-bold mt-2 text-[var(--color-app-text)]">7</p>
+        <p class="text-xs text-[var(--color-brand-primary)] font-medium mt-1">
+          Altas recientes pendientes de plan
+        </p>
+      </div>
+
+      <div class="p-5 rounded-2xl bg-[var(--color-app-surface)] border border-[var(--color-app-border)]">
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-bold uppercase tracking-wider text-[var(--color-app-text-muted)]">
+            Control Salud / Vacunas
+          </span>
+          <svg class="w-4 h-4 text-[var(--color-brand-accent)]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+        </div>
+        <p class="text-3xl font-bold mt-2 text-[var(--color-app-text)]">94%</p>
+        <p class="text-xs text-[var(--color-app-text-muted)] mt-1">
+          Esquema preventivo y ficha al día
+        </p>
+      </div>
+    </div>
+
+    <!-- BARRA DE FILTROS Y BÚSQUEDA -->
+    <div class="p-4 rounded-2xl bg-[var(--color-app-surface)] border border-[var(--color-app-border)]">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-3 items-center">
+
+        <!-- Buscador -->
+        <div class="lg:col-span-4 relative">
+          <input type="text"
+                 placeholder="Buscar por nombre, CI o código de estudiante..."
+                 class="w-full pl-9 pr-3 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)] placeholder-[var(--color-app-text-muted)] focus:outline-none focus:border-[var(--color-brand-primary)]" />
+          <svg class="w-4 h-4 text-[var(--color-app-text-muted)] absolute left-3 top-2.5" fill="none"
+               viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+          </svg>
+        </div>
+
+        <!-- Filtro por Centro -->
+        <div class="lg:col-span-3">
+          <select
+            class="w-full px-3 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)] focus:outline-none focus:border-[var(--color-brand-primary)]">
+            <option>Todos los centros</option>
+            <option>Centro El Alto (Sede Central)</option>
+            <option>Centro Distrital Río Seco</option>
+            <option>Centro Comunitario Senkata</option>
+          </select>
+        </div>
+
+        <!-- Filtro por Plan de Estudio -->
+        <div class="lg:col-span-3">
+          <select
+            class="w-full px-3 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)] focus:outline-none focus:border-[var(--color-brand-primary)]">
+            <option>Todos los planes de estudio</option>
+            <option>PE-PAL-2026-01 • Reforzamiento Integral</option>
+            <option>PE-PAL-2026-02 • Acompañamiento Psicosocial</option>
+            <option>Sin plan asignado (Pendientes)</option>
+          </select>
+        </div>
+
+        <!-- Filtro Estado -->
+        <div class="lg:col-span-2">
+          <select
+            class="w-full px-3 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)] focus:outline-none focus:border-[var(--color-brand-primary)]">
+            <option>Estado: Activos</option>
+            <option>Pendientes de plan</option>
+            <option>Egresados</option>
+            <option>Baja / Retirados</option>
+          </select>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- TARJETAS DE ESTUDIANTES (VISTA VISUAL DE BENEFICIARIOS) -->
+    <div>
+      <div class="flex items-center justify-between mb-3">
+        <div>
+          <h2 class="text-base font-bold text-[var(--color-app-text)]">Directorio de Estudiantes</h2>
+          <p class="text-xs text-[var(--color-app-text-muted)]">Vista rápida de asignación de centro, plan de estudio y
+            cobertura integral.</p>
+        </div>
+        <span class="text-xs font-medium text-[var(--color-app-text-muted)]">Mostrando 6 beneficiarios destacados</span>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4">
+
+        <!-- CARTA 1: ESTUDIANTE CON PLAN Y CENTRO ACTIVO -->
+        <div
+          class="rounded-2xl bg-[var(--color-app-surface)] border border-[var(--color-app-border)] p-5 flex flex-col justify-between hover:border-[var(--color-brand-primary)]/50 transition-colors">
+          <div>
+            <!-- Cabecera de la carta -->
+            <div class="flex items-start justify-between gap-3">
+              <div class="flex items-center gap-3">
+                <div
+                  class="w-11 h-11 rounded-full bg-[var(--color-brand-secondary)]/15 text-[var(--color-brand-secondary)] font-bold flex items-center justify-center text-sm shrink-0">
+                  CM
+                </div>
+                <div>
+                  <h3 class="text-sm font-bold text-[var(--color-app-text)]">Camila Mamani Quispe</h3>
+                  <p class="text-xs text-[var(--color-app-text-muted)]">11 años • 6° de Primaria • Cód. EST-1042</p>
+                </div>
+              </div>
+              <span
+                class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-[var(--color-brand-accent)]/15 text-[var(--color-brand-accent)]">
+                <span class="w-1.5 h-1.5 rounded-full bg-[var(--color-brand-accent)]"></span>
+                Activo
+              </span>
+            </div>
+
+            <!-- Asignación de Centro y Plan -->
+            <div class="mt-4 p-3 rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] space-y-2">
+              <div class="flex items-center justify-between text-xs">
+                <span class="text-[var(--color-app-text-muted)]">Centro asignado:</span>
+                <span class="font-semibold text-[var(--color-app-text)]">Centro El Alto (Central)</span>
+              </div>
+              <div class="flex items-center justify-between text-xs">
+                <span class="text-[var(--color-app-text-muted)]">Plan de estudio:</span>
+                <span class="font-semibold text-[var(--color-brand-secondary)]">PE-PAL-2026-01</span>
+              </div>
+              <p class="text-[11px] text-[var(--color-app-text-muted)] truncate">
+                Reforzamiento Escolar Integral y Comprensión Lectora
+              </p>
+            </div>
+
+            <!-- Cobertura Integral y Familia -->
+            <div class="mt-3.5 space-y-2">
+              <div class="flex flex-wrap gap-1.5">
+                <span
+                  class="px-2 py-0.5 rounded-md text-[10px] font-medium bg-[var(--color-brand-secondary)]/10 text-[var(--color-brand-secondary)]">
+                  Psicológico: 12/24h
+                </span>
+                <span
+                  class="px-2 py-0.5 rounded-md text-[10px] font-medium bg-[var(--color-brand-accent)]/15 text-[var(--color-brand-accent)]">
+                  Vacunas al día
+                </span>
+                <span
+                  class="px-2 py-0.5 rounded-md text-[10px] font-medium bg-[var(--color-brand-primary)]/15 text-[var(--color-brand-primary)]">
+                  Curso: Oratoria
+                </span>
+              </div>
+
+              <div>
+                <div class="flex justify-between text-[11px] mb-1">
+                  <span class="text-[var(--color-app-text-muted)]">Avance del plan (126 / 180 hrs)</span>
+                  <span class="font-semibold text-[var(--color-app-text)]">70%</span>
+                </div>
+                <div class="w-full h-1.5 rounded-full bg-[var(--color-app-bg)] overflow-hidden">
+                  <div class="h-full bg-[var(--color-brand-accent)] rounded-full" style="width: 70%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Botones de acción de la carta -->
+          <div class="mt-4 pt-3 border-t border-[var(--color-app-border)] flex items-center justify-between gap-2">
+            <a href="#asignacion-rapida"
+               class="px-2.5 py-1.5 text-xs font-semibold rounded-lg bg-[var(--color-brand-secondary)]/10 text-[var(--color-brand-secondary)] hover:bg-[var(--color-brand-secondary)] hover:text-white transition-colors">
+              Cambiar plan / centro
+            </a>
+            <div class="flex items-center gap-1.5">
+              <button type="button"
+                      class="px-2.5 py-1.5 text-xs font-medium rounded-lg border border-[var(--color-app-border)] text-[var(--color-app-text)] hover:border-[var(--color-brand-primary)] hover:text-[var(--color-brand-primary)] transition-colors">
+                Ficha
+              </button>
+              <button type="button"
+                      class="px-2.5 py-1.5 text-xs font-medium rounded-lg text-[var(--color-app-text-muted)] hover:text-[var(--color-brand-primary)] transition-colors">
+                Baja
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARTA 2: ESTUDIANTE CON PLAN PSICOSOCIAL -->
+        <div
+          class="rounded-2xl bg-[var(--color-app-surface)] border border-[var(--color-app-border)] p-5 flex flex-col justify-between hover:border-[var(--color-brand-primary)]/50 transition-colors">
+          <div>
+            <div class="flex items-start justify-between gap-3">
+              <div class="flex items-center gap-3">
+                <div
+                  class="w-11 h-11 rounded-full bg-[var(--color-brand-primary)]/15 text-[var(--color-brand-primary)] font-bold flex items-center justify-center text-sm shrink-0">
+                  JC
+                </div>
+                <div>
+                  <h3 class="text-sm font-bold text-[var(--color-app-text)]">Jhonatan Condori Apaza</h3>
+                  <p class="text-xs text-[var(--color-app-text-muted)]">15 años • 3° de Secundaria • Cód. EST-1089</p>
+                </div>
+              </div>
+              <span
+                class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-[var(--color-brand-accent)]/15 text-[var(--color-brand-accent)]">
+                <span class="w-1.5 h-1.5 rounded-full bg-[var(--color-brand-accent)]"></span>
+                Activo
+              </span>
+            </div>
+
+            <div class="mt-4 p-3 rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] space-y-2">
+              <div class="flex items-center justify-between text-xs">
+                <span class="text-[var(--color-app-text-muted)]">Centro asignado:</span>
+                <span class="font-semibold text-[var(--color-app-text)]">Centro Distrital Río Seco</span>
+              </div>
+              <div class="flex items-center justify-between text-xs">
+                <span class="text-[var(--color-app-text-muted)]">Plan de estudio:</span>
+                <span class="font-semibold text-[var(--color-brand-secondary)]">PE-PAL-2026-02</span>
+              </div>
+              <p class="text-[11px] text-[var(--color-app-text-muted)] truncate">
+                Acompañamiento Socioemocional y Prevención Juvenil
+              </p>
+            </div>
+
+            <div class="mt-3.5 space-y-2">
+              <div class="flex flex-wrap gap-1.5">
+                <span
+                  class="px-2 py-0.5 rounded-md text-[10px] font-medium bg-[var(--color-brand-secondary)]/10 text-[var(--color-brand-secondary)]">
+                  Psicológico: 28/40h
+                </span>
+                <span
+                  class="px-2 py-0.5 rounded-md text-[10px] font-medium bg-[var(--color-brand-primary)]/15 text-[var(--color-brand-primary)]">
+                  Control médico pendiente
+                </span>
+              </div>
+
+              <div>
+                <div class="flex justify-between text-[11px] mb-1">
+                  <span class="text-[var(--color-app-text-muted)]">Avance del plan (52 / 96 hrs)</span>
+                  <span class="font-semibold text-[var(--color-app-text)]">54%</span>
+                </div>
+                <div class="w-full h-1.5 rounded-full bg-[var(--color-app-bg)] overflow-hidden">
+                  <div class="h-full bg-[var(--color-brand-secondary)] rounded-full" style="width: 54%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-4 pt-3 border-t border-[var(--color-app-border)] flex items-center justify-between gap-2">
+            <a href="#asignacion-rapida"
+               class="px-2.5 py-1.5 text-xs font-semibold rounded-lg bg-[var(--color-brand-secondary)]/10 text-[var(--color-brand-secondary)] hover:bg-[var(--color-brand-secondary)] hover:text-white transition-colors">
+              Cambiar plan / centro
+            </a>
+            <div class="flex items-center gap-1.5">
+              <button type="button"
+                      class="px-2.5 py-1.5 text-xs font-medium rounded-lg border border-[var(--color-app-border)] text-[var(--color-app-text)] hover:border-[var(--color-brand-primary)] hover:text-[var(--color-brand-primary)] transition-colors">
+                Ficha
+              </button>
+              <button type="button"
+                      class="px-2.5 py-1.5 text-xs font-medium rounded-lg text-[var(--color-app-text-muted)] hover:text-[var(--color-brand-primary)] transition-colors">
+                Baja
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARTA 3: ESTUDIANTE RECIÉN DADO DE ALTA (SIN PLAN ASIGNADO AÚN) -->
+        <div
+          class="rounded-2xl bg-[var(--color-app-surface)] border border-[var(--color-brand-primary)]/40 p-5 flex flex-col justify-between">
+          <div>
+            <div class="flex items-start justify-between gap-3">
+              <div class="flex items-center gap-3">
+                <div
+                  class="w-11 h-11 rounded-full bg-[var(--color-brand-accent)]/15 text-[var(--color-brand-accent)] font-bold flex items-center justify-center text-sm shrink-0">
+                  VL
+                </div>
+                <div>
+                  <h3 class="text-sm font-bold text-[var(--color-app-text)]">Valeria Limachi Huanca</h3>
+                  <p class="text-xs text-[var(--color-app-text-muted)]">9 años • 4° de Primaria • Cód. EST-1124</p>
+                </div>
+              </div>
+              <span
+                class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-[var(--color-brand-primary)]/15 text-[var(--color-brand-primary)]">
+                Sin plan
+              </span>
+            </div>
+
+            <div class="mt-4 p-3 rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] space-y-2">
+              <div class="flex items-center justify-between text-xs">
+                <span class="text-[var(--color-app-text-muted)]">Centro asignado:</span>
+                <span class="font-semibold text-[var(--color-app-text)]">Centro Comunitario Senkata</span>
+              </div>
+              <div class="flex items-center justify-between text-xs">
+                <span class="text-[var(--color-app-text-muted)]">Plan de estudio:</span>
+                <span class="font-semibold text-[var(--color-brand-primary)]">Pendiente de asignación</span>
+              </div>
+              <p class="text-[11px] text-[var(--color-app-text-muted)]">
+                Alta registrada el 01/12/2026 • Familia: Fam. Limachi
+              </p>
+            </div>
+
+            <div class="mt-3.5 space-y-2">
+              <div class="flex flex-wrap gap-1.5">
+                <span
+                  class="px-2 py-0.5 rounded-md text-[10px] font-medium bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text-muted)]">
+                  Evaluación diagnóstica inicial
+                </span>
+                <span
+                  class="px-2 py-0.5 rounded-md text-[10px] font-medium bg-[var(--color-brand-accent)]/15 text-[var(--color-brand-accent)]">
+                  Carnet vacunas verificado
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-4 pt-3 border-t border-[var(--color-app-border)] flex items-center justify-between gap-2">
+            <a href="#asignacion-rapida"
+               class="px-3 py-1.5 text-xs font-semibold rounded-lg bg-[var(--color-brand-primary)] hover:bg-[var(--color-brand-primary-hover)] text-white transition-colors">
+              + Asignar plan ahora
+            </a>
+            <button type="button"
+                    class="px-2.5 py-1.5 text-xs font-medium rounded-lg border border-[var(--color-app-border)] text-[var(--color-app-text)] hover:border-[var(--color-brand-primary)]">
+              Ver ficha
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- PANELES OPERATIVOS: DAR DE ALTA ESTUDIANTE + ASIGNAR PLAN Y CENTRO -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 pt-2">
+
+      <!-- COLUMNA IZQUIERDA (7 COLS): DAR DE ALTA NUEVO ESTUDIANTE -->
+      <div id="alta-estudiante"
+           class="lg:col-span-7 rounded-2xl bg-[var(--color-app-surface)] border border-[var(--color-app-border)] p-6">
+        <div class="flex items-center justify-between pb-4 mb-5 border-b border-[var(--color-app-border)]">
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-[var(--color-brand-primary)]">
+              Registro de Beneficiario
+            </span>
+            <h2 class="text-lg font-bold text-[var(--color-app-text)]">
+              Dar de Alta Nuevo Estudiante
+            </h2>
+            <p class="text-xs text-[var(--color-app-text-muted)]">
+              Inscripción inicial con vinculación a familia, centro de atención y plan de estudio.
+            </p>
+          </div>
+          <span
+            class="px-2.5 py-1 text-xs font-mono font-semibold rounded-lg bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-brand-secondary)]">
+            EST-1125
+          </span>
+        </div>
+
+        <form class="space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5">
+            <div class="sm:col-span-2">
+              <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">Nombres y Apellidos</label>
+              <input type="text"
+                     placeholder="Ej. Luis Fernando Choque Ticona"
+                     class="w-full px-3.5 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]" />
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">Cédula de Identidad
+                (CI)</label>
+              <input type="text"
+                     placeholder="Ej. 13489210 LP"
+                     class="w-full px-3.5 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]" />
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5">
+            <div>
+              <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">Fecha de Nacimiento</label>
+              <input type="date"
+                     value="2014-05-18"
+                     class="w-full px-3 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]" />
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">Grado / Unidad
+                Educativa</label>
+              <input type="text"
+                     placeholder="Ej. 6° Primaria • U.E. Boliviano Holandés"
+                     class="w-full px-3.5 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]" />
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">Familia / Tutor
+                Responsable</label>
+              <select
+                class="w-full px-3 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]">
+                <option>Seleccionar familia registrada...</option>
+                <option>Familia Choque Ticona (Madre: Rosa Ticona)</option>
+                <option>Familia Mamani Quispe (Padre: Pedro Mamani)</option>
+                <option>+ Registrar nueva familia</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Asignación inicial de Centro y Plan -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 pt-1">
+            <div>
+              <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">Centro Palliri
+                Asignado</label>
+              <select
+                class="w-full px-3.5 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]">
+                <option>Centro El Alto (Sede Central)</option>
+                <option>Centro Distrital Río Seco</option>
+                <option>Centro Comunitario Senkata</option>
+              </select>
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">Plan de Estudio
+                Inicial</label>
+              <select
+                class="w-full px-3.5 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]">
+                <option>PE-PAL-2026-01 • Reforzamiento Escolar Integral</option>
+                <option>PE-PAL-2026-02 • Acompañamiento Socioemocional</option>
+                <option>Asignar más adelante</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Checks rápidos de documentación y salud de ingreso -->
+          <div class="p-3.5 rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)]">
+            <p class="text-xs font-semibold text-[var(--color-app-text)] mb-2">Verificación de Ingreso y Apoyo
+              Integral</p>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-xs text-[var(--color-app-text-muted)]">
+              <label class="inline-flex items-center gap-2">
+                <input type="checkbox" checked class="accent-[var(--color-brand-primary)]" />
+                <span>Carnet de vacunas presentado</span>
+              </label>
+              <label class="inline-flex items-center gap-2">
+                <input type="checkbox" checked class="accent-[var(--color-brand-primary)]" />
+                <span>Consentimiento del tutor</span>
+              </label>
+              <label class="inline-flex items-center gap-2">
+                <input type="checkbox" class="accent-[var(--color-brand-primary)]" />
+                <span>Requiere evaluación psicológica</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-end gap-3 pt-2 border-t border-[var(--color-app-border)]">
+            <button type="button"
+                    class="px-4 py-2 text-xs font-medium rounded-xl border border-[var(--color-app-border)] text-[var(--color-app-text)] hover:bg-[var(--color-app-bg)]">
+              Limpiar
+            </button>
+            <button type="button"
+                    class="px-5 py-2 text-xs font-semibold rounded-xl bg-[var(--color-brand-primary)] hover:bg-[var(--color-brand-primary-hover)] text-white shadow-sm">
+              Registrar Alta de Estudiante
+            </button>
+          </div>
+        </form>
+      </div>
+
+      <!-- COLUMNA DERECHA (5 COLS): ASIGNAR / REASIGNAR PLAN DE ESTUDIO Y CENTRO -->
+      <div id="asignacion-rapida"
+           class="lg:col-span-5 rounded-2xl bg-[var(--color-app-surface)] border border-[var(--color-app-border)] p-6 flex flex-col justify-between">
+        <div>
+          <div class="pb-4 mb-5 border-b border-[var(--color-app-border)]">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-[var(--color-brand-secondary)]">
+              Gestión Académica y Territorial
+            </span>
+            <h2 class="text-lg font-bold text-[var(--color-app-text)]">
+              Asignar Plan de Estudio y Centro
+            </h2>
+            <p class="text-xs text-[var(--color-app-text-muted)]">
+              Vincula un estudiante a un plan vigente o registra su traslado entre centros de la fundación.
+            </p>
+          </div>
+
+          <form class="space-y-4">
+            <div>
+              <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">Estudiante
+                Seleccionado</label>
+              <select
+                class="w-full px-3.5 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]">
+                <option>Valeria Limachi Huanca (EST-1124 • Sin plan)</option>
+                <option>Camila Mamani Quispe (EST-1042 • Centro El Alto)</option>
+                <option>Jhonatan Condori Apaza (EST-1089 • Río Seco)</option>
+              </select>
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">Centro de Atención
+                Destino</label>
+              <select
+                class="w-full px-3.5 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]">
+                <option>Centro Comunitario Senkata</option>
+                <option>Centro El Alto (Sede Central)</option>
+                <option>Centro Distrital Río Seco</option>
+              </select>
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">Plan de Estudio a Asignar
+                (Solo Vigentes)</label>
+              <select
+                class="w-full px-3.5 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]">
+                <option>PE-PAL-2026-01 • Reforzamiento Escolar Integral</option>
+                <option>PE-PAL-2026-02 • Acompañamiento Socioemocional</option>
+                <option>PE-PAL-2026-03 • Escuela de Padres y Crianza</option>
+              </select>
+            </div>
+
+            <div class="grid grid-cols-2 gap-3">
+              <div>
+                <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">Fecha de Inicio</label>
+                <input type="date"
+                       value="2026-12-02"
+                       class="w-full px-3 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]" />
+              </div>
+
+              <div>
+                <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">Turno / Horario</label>
+                <select
+                  class="w-full px-3 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]">
+                  <option>Turno Mañana</option>
+                  <option>Turno Tarde</option>
+                  <option>Sábados / Talleres</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold text-[var(--color-app-text)] mb-1">Observación de Asignación /
+                Traslado</label>
+              <input type="text"
+                     placeholder="Ej. Cambio de domicilio familiar a zona Senkata..."
+                     class="w-full px-3.5 py-2 text-sm rounded-xl bg-[var(--color-app-bg)] border border-[var(--color-app-border)] text-[var(--color-app-text)]" />
+            </div>
+
+            <button type="button"
+                    class="w-full py-2.5 px-4 text-xs font-semibold rounded-xl bg-[var(--color-brand-secondary)] text-white hover:opacity-95 shadow-sm transition-colors">
+              Confirmar Asignación de Plan y Centro
+            </button>
+          </form>
+        </div>
+
+        <!-- Resumen de historial de cambios -->
+        <div
+          class="mt-5 p-3.5 rounded-xl bg-[var(--color-brand-accent)]/10 border border-[var(--color-brand-accent)]/25">
+          <p class="text-xs font-semibold text-[var(--color-brand-accent)]">
+            Trazabilidad de Historial Académico
+          </p>
+          <p class="text-[11px] text-[var(--color-app-text-muted)] mt-1 leading-relaxed">
+            Cada cambio de plan o traslado de centro queda guardado en el historial del estudiante sin perder las horas
+            de apoyo psicológico, médico ni vacunas registradas previamente.
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</div>

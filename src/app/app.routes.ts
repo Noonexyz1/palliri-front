@@ -16,7 +16,15 @@ export const routes: Routes = [
     path: 'admin',
     loadComponent: () =>
       import('./features/admin/admin-layout/admin-layout').then((m) => m.AdminLayout),
-    loadChildren: () => import('./features/admin/admin-layout/admin.layout.routes').then((m) => m.adminLayoutRoutes), // O el nombre que exportes en tu archivo de rutas
+    loadChildren: () =>
+      import('./features/admin/admin-layout/admin.layout.routes').then((m) => m.adminLayoutRoutes), // O el nombre que exportes en tu archivo de rutas
+  },
+  {
+    path: 'academica',
+    loadComponent: () =>
+      import('./features/academica/academica-layout/academica-layout').then((m) => m.AcademicaLayout),
+    loadChildren: () =>
+      import('./features/academica/academica-layout/academica.layout.routes').then((m) => m.academicaLayoutRoutes), // O el nombre que exportes en tu archivo de rutas
   },
   {
     path: 'principal',
