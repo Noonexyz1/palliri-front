@@ -1,0 +1,1 @@
+import{Fa as t,Ga as n,Ma as c,sa as e}from"./chunk-PAAWKDLK.js";import"./chunk-2NFLSA4Y.js";var o=class a{static \u0275fac=function(i){return new(i||a)};static \u0275cmp=e({type:a,selectors:[["app-participacion"]],decls:2,vars:0,template:function(i,r){i&1&&(t(0,"p"),c(1,"participacion works!"),n())},encapsulation:2})};export{o as Participacion};
